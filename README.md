@@ -26,12 +26,14 @@ Current state:
 ------
 **Hardware:**
 
+**Board version: v4_untuned.** The schematic in `cad/opencatflap` has calculated antenna values that aren't matched to real coils yet, and the PCB layout doesn't include them. Don't order it. [V4_TUNING.md](V4_TUNING.md) lists what to measure and change to get to v4. The last built board is v3 (commit b72d1a2).
+
 It is bases on an ESP32 (Arduino Nano ESP32 for development) with various sensors and two servos to lock/unlock.
 The 3D model is ready to be tested and a printed version is already in use to debug the code. Slight adjustments to the
 antenna design will be done in future.
 
 Used vital parts:
-- 2x PIR (motion detection): Panasonic AMN33111, testing with cheaper options
+- 2x PIR (motion detection): Senba SB312 (earlier boards: Panasonic AMN33111)
 - 2x light barrier for flap detection: TCST 1103
 - 2x light barrier for tunnel passage: IR LED + NE555 and TSOP18*38 and TSOP18*56
 - 2x RFID reader: EM4095
@@ -40,7 +42,7 @@ Used vital parts:
 **Software:**
 
 The software runs a main process that handles global configs and aggregates events reported by the two state machines.
-After the last hardware overhaul, quite some work is to be done to update sensors and reading RFID from EM4095 instead of WL-134
+RFID tags are read through the two EM4095. The light barriers for the flap and the tunnel are on the board, but the firmware doesn't use them yet.
 
 ## State machines
 The locking and unlocking logic is split up into two independent state machines, one for each direction of travel.
@@ -95,14 +97,14 @@ A new board ships with Arduino's stock partition table, which has no `spiffs` pa
 The partition table only has to be flashed once per board. Afterwards, firmware updates can use DFU (comment out `upload_protocol = esptool`) or the `arduino_nano_esp32_ota` environment. Filesystem uploads always need esptool.
 
 **Future Improvements:**
-- NE555 is too inconsistant due to 5% tolerance capacitor with bad temperature coefficient
-- Tuning condensators for EM4095 have to be bigger to allow more jiggle-room when building an antenna
-- Condensators to configure EM4095 need to have better tolerance and temperature coefficient to get as close to required frequency as possible. Current ones allow reading big chips, small tubes and implanted ones need a lot of hugging the antenna.
+- More RFID range: a bare chip currently reads up to about 4 cm from the antenna plane (see [V4_TUNING.md](V4_TUNING.md))
 - Cheaper connectors for the PCB and external sensors
 - Battery backup circuit
 - ESP32 directly onboard
 
-![schematics](img/electronics.png)
+Schematic of board v1. The current one is in `cad/opencatflap`.
+
+![schematic of board v1](img/electronics.png)
 ![pcb](img/pcb.jpg)
 ![pic1](img/IMG_3608.PNG)
 ![pic2](img/IMG_2905.jpg)

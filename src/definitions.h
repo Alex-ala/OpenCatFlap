@@ -55,7 +55,7 @@
 // Clock edges are counted by PCNT. Filter is in APB (80 MHz) cycles: 100 = 1.25us, which
 // rejects glitches while passing the 3.73us half period of the 134 kHz carrier.
 // Reflected CRC-16/CCITT (Kermit) polynomial, init 0x0000, covering the first 8 data
-// bytes of an ISO11784/11785 FDX-B frame. Verified against the capture in RFID.md.
+// bytes of an ISO11784/11785 FDX-B frame. Verified against CAPTURED_FRAME in ocf_test_support.h.
 #define OCF_RFID_CRC_POLY 0x8408
 #define OCF_RFID_PCNT_FILTER 100
 #define OCF_RFID_PCNT_LIMIT 30000

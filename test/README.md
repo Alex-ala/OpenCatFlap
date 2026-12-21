@@ -8,6 +8,6 @@
 
 After a dependency update, run the first three. `pio pkg update` pulls the newest versions the specs in `platformio.ini` allow.
 
-The RFID suite feeds the frame captured in `debug rfid.txt` (tag 900 158002010860) through the real ISR, PCNT and queue path.
+The RFID suite feeds a frame captured from a real implant (tag 900 158002010860, `CAPTURED_FRAME` in `test/mocks/OCFNativeMocks/src/ocf_test_support.h`) through the real ISR, PCNT and queue path.
 
 `nano_esp32_test` reads the clock from both readers and moves both servos to their locked position; it writes only `/ocf_test.*` on SPIFFS and removes them afterwards.

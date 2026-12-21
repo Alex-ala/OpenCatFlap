@@ -3983,6 +3983,164 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_02x06_Odd_Even"
 			(pin_names
 				(offset 1.016)
@@ -10426,860 +10584,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "S2B-PH-K-SLFSN_2"
-			(body_styles demorgan)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 8.89 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "S2B-PH-K-SLFSN"
-				(at 7.62 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "OpenCatFlap:CONN_S2B-PH-K-S_JST"
-				(at 7.62 -6.604 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "S2B-PH-K-SLFSN"
-				(at 8.636 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "S2B-PH-K-SLFSN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "JST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "S2B-PH-K-S(LF)(SN)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CONN_S2B-PH-K-S_JST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "S2B-PH-K-SLFSN_2_1_1"
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -5.08) (xy 12.7 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0) (xy 8.89 0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0) (xy 8.89 -0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54) (xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54) (xy 8.89 -1.6933)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54) (xy 8.89 -3.3867)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 2.54) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 -5.08) (xy 12.7 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "S2B-PH-K-SLFSN_2_1_2"
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -5.08) (xy 12.7 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 8.89 0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 8.89 -0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 8.89 -1.6933)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 8.89 -3.3867)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 2.54) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 -5.08) (xy 12.7 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "S2B-PH-K-SLFSN_3"
-			(body_styles demorgan)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 8.89 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "S2B-PH-K-SLFSN"
-				(at 7.62 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "OpenCatFlap:CONN_S2B-PH-K-S_JST"
-				(at 7.62 -6.604 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "S2B-PH-K-SLFSN"
-				(at 8.636 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "S2B-PH-K-SLFSN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "JST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "S2B-PH-K-S(LF)(SN)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CONN_S2B-PH-K-S_JST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "S2B-PH-K-SLFSN_3_1_1"
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -5.08) (xy 12.7 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0) (xy 8.89 0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0) (xy 8.89 -0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54) (xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54) (xy 8.89 -1.6933)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54) (xy 8.89 -3.3867)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 2.54) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 -5.08) (xy 12.7 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "S2B-PH-K-SLFSN_3_1_2"
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -5.08) (xy 12.7 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 8.89 0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 8.89 -0.8467)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 8.89 -1.6933)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 8.89 -3.3867)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 2.54) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 -5.08) (xy 12.7 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "S3B-PH-K-S_LFSN_1"
 			(body_styles demorgan)
 			(pin_names
@@ -15209,7 +14513,7 @@
 		)
 		(uuid "ae8266c1-5ee9-4ecb-ba86-df264edecfb8")
 	)
-	(text "RFID outside signal"
+	(text "RFID inside signal"
 		(exclude_from_sim no)
 		(at 330.962 91.186 0)
 		(effects
@@ -15229,7 +14533,7 @@
 		)
 		(uuid "d2369cba-3114-41f4-8f8c-0e683af7a824")
 	)
-	(text "RFID Inside"
+	(text "RFID Outside"
 		(exclude_from_sim no)
 		(at 20.574 16.002 0)
 		(effects
@@ -15239,7 +14543,7 @@
 		)
 		(uuid "d2895880-c2a0-45d4-8a50-c1c13579a7c3")
 	)
-	(text "RFID Inside sleep\n"
+	(text "RFID Outside sleep\n"
 		(exclude_from_sim no)
 		(at 105.156 91.186 0)
 		(effects
@@ -15269,7 +14573,7 @@
 		)
 		(uuid "ea6c3f52-9458-4a02-9822-d2bde036efb8")
 	)
-	(text "Each shunt adds its cap to CRES.\nTune to 134.2 kHz, start: 68p + 120p"
+	(text "Each shunt adds its cap to CRES.\nTune to 134.2 kHz, start: 120p + 220p"
 		(exclude_from_sim no)
 		(at 66.04 58.42 0)
 		(effects
@@ -27758,7 +27062,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "27Ω"
+		(property "Value" "24Ω"
 			(at 44.2214 28.2829 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27792,7 +27096,7 @@
 				)
 			)
 		)
-		(property "Description" "Antenna series resistor, 27Ω ±1% 1W 2512"
+		(property "Description" "Antenna series resistor, 24Ω ±1% 1W 2512"
 			(at 45.72 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27803,7 +27107,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "RC2512FK-0727RL"
+		(property "Manufacturer Part" "RC2512FK-0724RL"
 			(at 45.72 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27825,7 +27129,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C877905"
+		(property "Supplier Part" "C877885"
 			(at 45.72 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27857,7 +27161,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C877905"
+		(property "LCSC" "C877885"
 			(at 45.72 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -30320,7 +29624,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "390pF"
+		(property "Value" "820pF"
 			(at 30.48 47.1297 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30354,7 +29658,7 @@
 				)
 			)
 		)
-		(property "Description" "CRES fixed part, 390pF 1kV NP0 ±5% 1206"
+		(property "Description" "CRES fixed part, 820pF 1kV NP0 ±5% 1206"
 			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -30365,7 +29669,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CC1206JKNPOCBN391"
+		(property "Manufacturer Part" "CC1206JKNPOCBN821"
 			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -30387,7 +29691,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C326659"
+		(property "Supplier Part" "C527262"
 			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -30419,7 +29723,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C326659"
+		(property "LCSC" "C527262"
 			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -31274,7 +30578,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "27Ω"
+		(property "Value" "24Ω"
 			(at 321.0814 28.2829 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31308,7 +30612,7 @@
 				)
 			)
 		)
-		(property "Description" "Antenna series resistor, 27Ω ±1% 1W 2512"
+		(property "Description" "Antenna series resistor, 24Ω ±1% 1W 2512"
 			(at 322.58 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -31319,7 +30623,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "RC2512FK-0727RL"
+		(property "Manufacturer Part" "RC2512FK-0724RL"
 			(at 322.58 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -31341,7 +30645,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C877905"
+		(property "Supplier Part" "C877885"
 			(at 322.58 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -31373,7 +30677,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C877905"
+		(property "LCSC" "C877885"
 			(at 322.58 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -33228,9 +32532,8 @@
 		)
 	)
 	(symbol
-		(lib_name "S2B-PH-K-SLFSN_3")
-		(lib_id "OpenCatFlap:S2B-PH-K-SLFSN")
-		(at 302.26 34.29 180)
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 297.18 34.29 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33240,7 +32543,7 @@
 		(dnp no)
 		(uuid "7e13d3ad-9445-42e9-a77c-bcafb798fad2")
 		(property "Reference" "P8"
-			(at 299.2882 42.8625 0)
+			(at 297.18 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33248,45 +32551,20 @@
 					(face "Arial")
 					(size 1.6891 1.6891)
 				)
-				(justify right top)
 			)
 		)
-		(property "Value" "S2B-PH-K-SLFSN"
-			(at 294.64 38.354 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "OpenCatFlap:CONN_S2B-PH-K-S_JST"
-			(at 294.64 27.686 0)
-			(hide yes)
+		(property "Value" "B2PS-VH"
+			(at 297.18 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
 			)
 		)
-		(property "Datasheet" "S2B-PH-K-SLFSN"
-			(at 293.624 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "RF Outside"
-			(at 302.26 34.29 0)
+		(property "Footprint" "Connector_JST:JST_VH_B2PS-VH_1x02_P3.96mm_Horizontal"
+			(at 297.18 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33296,8 +32574,30 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "S2B-PH-K-S(LF)(SN)"
-			(at 302.26 34.29 0)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf"
+			(at 297.18 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Antenna connector inside reader (U12), JST VH 250V"
+			(at 297.18 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "B2PS-VH(LF)(SN)"
+			(at 297.18 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33308,7 +32608,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 302.26 34.29 0)
+			(at 297.18 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33318,8 +32618,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C173752"
-			(at 302.26 34.29 0)
+		(property "LCSC" "C158007"
+			(at 297.18 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33330,7 +32630,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 302.26 34.29 0)
+			(at 297.18 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33340,8 +32640,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C173752"
-			(at 302.26 34.29 0)
+		(property "Supplier Part" "C158007"
+			(at 297.18 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33352,7 +32652,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 302.26 34.29 0)
+			(at 297.18 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40222,7 +39522,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "390pF"
+		(property "Value" "820pF"
 			(at 317.5 47.1297 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40256,7 +39556,7 @@
 				)
 			)
 		)
-		(property "Description" "CRES fixed part, 390pF 1kV NP0 ±5% 1206"
+		(property "Description" "CRES fixed part, 820pF 1kV NP0 ±5% 1206"
 			(at 314.96 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -40267,7 +39567,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CC1206JKNPOCBN391"
+		(property "Manufacturer Part" "CC1206JKNPOCBN821"
 			(at 314.96 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -40289,7 +39589,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C326659"
+		(property "Supplier Part" "C527262"
 			(at 314.96 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -40321,7 +39621,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C326659"
+		(property "LCSC" "C527262"
 			(at 314.96 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -43987,9 +43287,8 @@
 		)
 	)
 	(symbol
-		(lib_name "S2B-PH-K-SLFSN_2")
-		(lib_id "OpenCatFlap:S2B-PH-K-SLFSN")
-		(at 27.94 33.02 180)
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 22.86 33.02 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43999,7 +43298,7 @@
 		(dnp no)
 		(uuid "fbbcb600-cd80-4380-9aa8-a32a360ef0e6")
 		(property "Reference" "P7"
-			(at 25.0952 41.5925 0)
+			(at 22.86 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44007,45 +43306,20 @@
 					(face "Arial")
 					(size 1.6891 1.6891)
 				)
-				(justify right top)
 			)
 		)
-		(property "Value" "S2B-PH-K-SLFSN"
-			(at 20.32 37.084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "OpenCatFlap:CONN_S2B-PH-K-S_JST"
-			(at 20.32 26.416 0)
-			(hide yes)
+		(property "Value" "B2PS-VH"
+			(at 22.86 27.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
 			)
 		)
-		(property "Datasheet" "S2B-PH-K-SLFSN"
-			(at 19.304 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "RF Inside"
-			(at 27.94 33.02 0)
+		(property "Footprint" "Connector_JST:JST_VH_B2PS-VH_1x02_P3.96mm_Horizontal"
+			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44055,8 +43329,30 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "S2B-PH-K-S(LF)(SN)"
-			(at 27.94 33.02 0)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf"
+			(at 22.86 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Antenna connector outside reader (U11), JST VH 250V"
+			(at 22.86 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "B2PS-VH(LF)(SN)"
+			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44067,7 +43363,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 27.94 33.02 0)
+			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44078,7 +43374,7 @@
 			)
 		)
 		(property "Manufactuerer Part" ""
-			(at 27.94 33.02 0)
+			(at 22.86 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44087,8 +43383,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C173752"
-			(at 27.94 33.02 0)
+		(property "LCSC" "C158007"
+			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44099,7 +43395,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 27.94 33.02 0)
+			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44109,8 +43405,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C173752"
-			(at 27.94 33.02 0)
+		(property "Supplier Part" "C158007"
+			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44121,7 +43417,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 27.94 33.02 0)
+			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

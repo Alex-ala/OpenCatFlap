@@ -43,7 +43,7 @@
 
 namespace ocf_test
 {
-    // Frame captured from a real implant with this board, see "debug rfid.txt".
+    // Frame captured from a real implant with this board.
     inline const char *CAPTURED_FRAME =
         "00000000001"
         "001101111" "010110101" "111001011" "100100111" "001001001" "100001111"
