@@ -39,7 +39,9 @@ The IR barrier needs an aligned LED/receiver pair, the 555 timing and 9 V, and i
 
 ## 1. Schematic
 
-### 1.1 Remove (tunnel IR)
+### 1.1 Remove (tunnel IR): done
+
+Removed from the v4_untuned schematic on 2026-12-21. The v3 board still has these parts, and the PCB layout still has to be updated.
 
 | Function | Parts |
 |---|---|
@@ -47,11 +49,9 @@ The IR barrier needs an aligned LED/receiver pair, the 555 timing and 9 V, and i
 | Emitter, outside (56 kHz) | U5, R26, R27, R28, C36, C37, P10 |
 | Receiver inside, net `Tunnel_IR_IN` | P9, R23, R24, U4 |
 | Receiver outside, net `Tunnel_IR_OUT` | P12, R25, R32, U14 |
-
-That is 26 parts: 2 × NE555, 2 × BC546, 4 connectors, 10 resistors, 4 capacitors. The netlist shows none of them on any other net. Sides were checked against the schematic text notes and the 555 timing values (U13 = 38.2 kHz, U5 = 55.6 kHz).
 | Nets | `Tunnel_IR_IN` (P15.14, D11) and `Tunnel_IR_OUT` (P15.15, D12) |
 
-After this, +9V only feeds the LMR54410 buck (U3) and the Nano VIN.
+These were 22 parts: 2 × NE555, 2 × BC546, 4 connectors, 10 resistors, 4 capacitors. +9V now only feeds the LMR54410 buck (U3) and the Nano VIN.
 
 ### 1.2 Buses and pins
 
@@ -108,7 +108,7 @@ D0/D1 (UART0, boot log) and D13 (LED) stay unused. None of the new pins is an ES
 
 | Module pin | Connection |
 |---|---|
-| VIN | +3V3, 10 µF + 100 nF at each socket/connector |
+| VIN | +3V3, 10 µF + 100 nF at each socket/connector. **Conflicts with U2:** the LM1117 needs 0.3–22 Ω ESR at its output (C2 is a tantalum for that reason), so use tantalums here too or switch to a regulator that is stable with ceramics |
 | GND | GND |
 | SDA, SCL | to the bus pins. 2.2 kΩ pull-ups to +3V3 on the main board, fitted by default (see below) |
 | INT | to the INT pin. The module has its pull-up; leave a DNP 47 kΩ footprint |
@@ -169,7 +169,7 @@ Footprint:
 
 ### 2.2 Defines (`definitions.h`)
 
-Replace the stale `OCF_TUNNELIR_*` defines (D4/A7 there, D11/D12 in the schematic) with:
+Add (the unused `OCF_TUNNELIR_*` defines are already gone):
 
 ```
 OCF_TOF_INSIDE_SDA   D11
@@ -271,8 +271,8 @@ The tunnel state is reported but never fed back into the state machines.
 
 | Resource | Today | After | Of |
 |---|---|---|---|
-| Nano header GPIOs wired | 14 (12 used by firmware; D11/D12 wired, unused) | 18 | 22 (D0–D13, A0–A7) |
-| Free GPIOs | D4, A0, A1, A3, A7 (+ D0/D1/D13) | A3 (+ D0/D1/D13) | |
+| Nano header GPIOs wired | 12 (v3: 14, with D11/D12 for the tunnel IR) | 18 | 22 (D0–D13, A0–A7) |
+| Free GPIOs | D4, D11, D12, A0, A1, A3, A7 (+ D0/D1/D13) | A3 (+ D0/D1/D13) | |
 | I²C controllers | 0 | 2 (`Wire`, `Wire1`) | 2 |
 | PCNT units | 2 (RFID clocks) | 2 | 4 |
 | LEDC channels | 2 (servos) | 2 | 8 |
@@ -290,7 +290,7 @@ The tunnel state is reported but never fed back into the state machines.
    - Measure module VDD while ranging (VIN = 3.3 V), and the 5 V rail during a servo move.
    - Measure always-on, sleep and wake current, and the wake-to-first-frame time.
    - Record frames of a cat (or fur sample) walking through. Those become the test fixtures.
-3. **Firmware on the current board.** On today's board D11/D12 still carry the tunnel IR, so the free pins are A0, A1, A3, A7 and D4. Run the two buses on A0/A1 and A3/D4, and poll `isDataReady` instead of using INT. With the TSOP receivers unplugged, P9 and P12 pins 1/2 give +3V3/GND for the modules. The pin defines then change once for the new board. Order: detector and tests, driver and task, run policy, transit detector, MQTT.
+3. **Firmware on the current board.** On the v3 board D11/D12 still carry the tunnel IR, so the free pins are A0, A1, A3, A7 and D4. Run the two buses on A0/A1 and A3/D4, and poll `isDataReady` instead of using INT. With the TSOP receivers unplugged, P9 and P12 pins 1/2 give +3V3/GND for the modules. The pin defines then change once for the new board. Order: detector and tests, driver and task, run policy, transit detector, MQTT.
 4. **Schematic and PCB changes**, as their own change, with the socket footprint taken from the measured module. They can share an order with the v4 antenna changes (`V4_TUNING.md`).
 
 ## 4. Decisions

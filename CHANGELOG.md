@@ -9,7 +9,7 @@ A high-level history of OpenCatFlap, grouped by periods of activity.
 - RFID decoder rewritten: it fills in pulses the EM4095 drops at a distance, votes across repeated frames and checks guesses by CRC.
 - PCB revision v2 (NP0 capacitors, switchable tuning bank), then v3 (wider tuning range, corrected Arduino header), which is the board in use.
 - Swapped inside/outside labels of the RFID readers corrected in schematic and PCB.
-- Schematic of v4_untuned: 24 Ω and 820 pF for new 0.64 mH antennas, 250 V antenna connectors. PCB still to be updated.
+- Schematic of v4_untuned: 24 Ω and 820 pF for new 0.64 mH antennas, 250 V antenna connectors, tantalum output capacitor for the 3.3 V regulator, tunnel light barriers removed. PCB still to be updated.
 
 ## Summer 2026 (Jul): Code review and hardening
 - Fixed the servo channel attach, an MQTT memory leak, unsafe string copies, certificate memory corruption, and mutex use inside interrupts.

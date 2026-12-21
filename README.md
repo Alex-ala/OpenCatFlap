@@ -12,7 +12,7 @@ I want my flap to have at least these features:
 3. Easy install via AP/Wifi
 4. Motion detection on both sides of the flap to check on where a cat is and where it moves to
 5. Light barrier that detects into which direction the flap got opened
-6. Light barrier in both sides of the "tunnel" to check into which direction the cat moved
+6. Sensor in both sides of the "tunnel" to check into which direction the cat moved (not on v4, see [tunnel_tof_plan.md](plans/tunnel_tof_plan.md))
 7. Independent control of mechanic in and out control. (My cats outsmart SureFlap by letting each other out/in)
 8. Two RFID sensors to detect cats on each side and possibly both!
 9. Modular design to easily remove the cover, the electronics and the mechanical parts without having to unscrew screws from the outside.
@@ -35,14 +35,13 @@ antenna design will be done in future.
 Used vital parts:
 - 2x PIR (motion detection): Senba SB312 (earlier boards: Panasonic AMN33111)
 - 2x light barrier for flap detection: TCST 1103
-- 2x light barrier for tunnel passage: IR LED + NE555 and TSOP18*38 and TSOP18*56
 - 2x RFID reader: EM4095
 - 2x Servo: DSM44
 
 **Software:**
 
 The software runs a main process that handles global configs and aggregates events reported by the two state machines.
-RFID tags are read through the two EM4095. The light barriers for the flap and the tunnel are on the board, but the firmware doesn't use them yet.
+RFID tags are read through the two EM4095. The light barriers for the flap are on the board, but the firmware doesn't use them yet. The tunnel light barriers on boards up to v3 aren't used either and are removed from v4.
 
 ## State machines
 The locking and unlocking logic is split up into two independent state machines, one for each direction of travel.

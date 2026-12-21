@@ -157,9 +157,9 @@ If two rows disagree, use 27 Ω and 27 pF. The limits behind this are 250 mA ant
 
 - [ ] Apply the changes from step 4 to both readers: value, description, manufacturer, part number and LCSC fields.
 - [ ] Set the start jumpers in the schematic note from the table below.
-- [ ] Run ERC. 16 errors are expected; they come from symbol pin types and missing power flags.
-- [ ] Update the PCB from the schematic. P7/P8 get a larger footprint. Keep the `IN_NODE` and `OUT_NODE` traces short and well away from other copper; they carry over 100 V.
-- [ ] Align the Arduino sockets. The rows are 15.00 mm apart, but the Nano needs 15.24 mm, and P16 sits 0.2 mm too high. With P15 at (147.5, 99.68), move P16 from (162.5, 135.04) to **(162.74, 135.24)** and keep its 180° rotation.
+- [ ] Run ERC. 12 errors are expected; they come from symbol pin types and missing power flags.
+- [ ] Update the PCB from the schematic. P7/P8 get a larger footprint, the 22 tunnel IR parts go, and C2 becomes a tantalum: its marked side (+) goes to +3V3. Keep the `IN_NODE` and `OUT_NODE` traces short and well away from other copper; they carry over 100 V.
+- [x] Align the Arduino sockets: done on 2026-12-21. The rows are now 15.24 mm apart (v3: 15.00 mm, and P16 0.2 mm too high). If P15 moves, move P16 with it: P15 is at (147.5, 99.68), P16 at (162.74, 135.24), rotated 180°.
 - [ ] Decide whether the tunnel sensors (`tunnel_tof_plan.md`) go into the same order.
 - [ ] Fill in the results below and change **v4_untuned** to **v4** here, in `README.md` and in `CHANGELOG.md`.
 
@@ -239,8 +239,10 @@ A needed change in capacitance is `ΔC ≈ C0 · ((f / 134.2 kHz)² − 1)`.
 - **Two 100 nF per EM4095** (C16/C47, C27/C54), one each at pins 4 and 7, within 2 mm.
 - **C20/C23 are 6.8 nF**, as the datasheet asks. v1 had 10 nF.
 - **PIR U10 is a Senba SB312.** The Panasonic AMN33111 costs about $10 and had no JLC stock. Same pin order. Keep it out of direct sunlight.
+- **C2 is a tantalum (TAJA106K016RNJ, 3 Ω ESR).** The LM1117 (U2) needs 0.3–22 Ω ESR at its output to stay stable; the ceramic used up to v3 is far below that. Don't add large ceramics to +3V3 without checking this.
+- **No tunnel light barriers.** The current firmware doesn't use them. D11 and D12 are free; `tunnel_tof_plan.md` describes a possible replacement.
 - **L1 is a 12 µH FNR6045S120MT.** It doesn't saturate up to the current limit of U3 (1.9 A).
-- **The Arduino sits in two sockets, P15 and P16.** Their orientation on the PCB is correct since v3 (commit b72d1a2): D1 is opposite VIN, and the 4th pin on the left, GND, is opposite VBUS. The row spacing still needs a small correction, see step 5.
+- **The Arduino sits in two sockets, P15 and P16.** Their orientation on the PCB is correct since v3 (commit b72d1a2): D1 is opposite VIN, and the 4th pin on the left, GND, is opposite VBUS. The row spacing was corrected for v4, see step 5.
 - **EM4095 (C17203964) had no JLC stock** in October 2026. Order it through JLC global sourcing.
 
 Every part has an `LCSC` field. To export the BOM for JLC:
