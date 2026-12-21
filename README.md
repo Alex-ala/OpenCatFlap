@@ -26,7 +26,7 @@ Current state:
 ------
 **Hardware:**
 
-**Board version: v4_untuned.** The schematic in `cad/opencatflap` has calculated antenna values that aren't matched to real coils yet, and the PCB layout doesn't include them. Don't order it. [V4_TUNING.md](V4_TUNING.md) lists what to measure and change to get to v4. The last built board is v3 (commit b72d1a2).
+**Board version: v4_untuned.** The schematic in `cad/opencatflap` has calculated antenna values that aren't matched to real coils yet, and the PCB layout doesn't include them. Don't order it. [V4_TUNING.md](plans/V4_TUNING.md) lists what to measure and change to get to v4. The last built board is v3 (commit b72d1a2).
 
 It is bases on an ESP32 (Arduino Nano ESP32 for development) with various sensors and two servos to lock/unlock.
 The 3D model is ready to be tested and a printed version is already in use to debug the code. Slight adjustments to the
@@ -97,7 +97,7 @@ A new board ships with Arduino's stock partition table, which has no `spiffs` pa
 The partition table only has to be flashed once per board. Afterwards, firmware updates can use DFU (comment out `upload_protocol = esptool`) or the `arduino_nano_esp32_ota` environment. Filesystem uploads always need esptool.
 
 **Future Improvements:**
-- More RFID range: a bare chip currently reads up to about 4 cm from the antenna plane (see [V4_TUNING.md](V4_TUNING.md))
+- More RFID range: a bare chip currently reads up to about 4 cm from the antenna plane (see [V4_TUNING.md](plans/V4_TUNING.md))
 - Cheaper connectors for the PCB and external sensors
 - Battery backup circuit
 - ESP32 directly onboard

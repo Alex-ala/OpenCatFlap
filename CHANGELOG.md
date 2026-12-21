@@ -5,7 +5,7 @@ A high-level history of OpenCatFlap, grouped by periods of activity.
 ## Autumn 2026 (Oct – Dec): Tests, API and antenna tuning
 - Native unit test suite with mocks for config, helper, lock, MQTT, RFID, state machine, webserver and wifi, plus embedded hardware tests and a GitHub Actions workflow.
 - Webserver reworked into a JSON API (`/api`, `/api/cats`, `/api/certs`) with over-the-air firmware updates (`/api/update`); partition table adjusted.
-- Firmware reports the EM4095 antenna's resonant frequency for tuning; tuning notes in `V4_TUNING.md`.
+- Firmware reports the EM4095 antenna's resonant frequency for tuning; tuning notes in `plans/V4_TUNING.md`.
 - RFID decoder rewritten: it fills in pulses the EM4095 drops at a distance, votes across repeated frames and checks guesses by CRC.
 - PCB revision v2 (NP0 capacitors, switchable tuning bank), then v3 (wider tuning range, corrected Arduino header), which is the board in use.
 - Swapped inside/outside labels of the RFID readers corrected in schematic and PCB.
