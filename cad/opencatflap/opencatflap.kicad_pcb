@@ -36795,14 +36795,6 @@
 		(uuid "fe72779b-7347-473c-b620-05b05b917573")
 	)
 	(segment
-		(start 162.5 135.12)
-		(end 162.5 135.816318)
-		(width 0.508)
-		(layer "B.Cu")
-		(net "unconnected-(P16-Pin_1-Pad1)")
-		(uuid "d12d411d-6e2b-4155-9b06-834cd3cb2a3b")
-	)
-	(segment
 		(start 165.046 116.003999)
 		(end 165.025001 115.983)
 		(width 0.508)
