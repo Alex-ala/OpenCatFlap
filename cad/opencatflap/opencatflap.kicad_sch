@@ -15149,7 +15149,7 @@
 		)
 		(uuid "4a39793e-633f-4a47-937b-211a1540d334")
 	)
-	(text "RFID Outside"
+	(text "RFID Inside"
 		(exclude_from_sim no)
 		(at 296.164 16.002 0)
 		(effects
@@ -15159,7 +15159,7 @@
 		)
 		(uuid "5e6dfb31-7cdc-48a0-a40d-1f63d7e63603")
 	)
-	(text "RFID inside signal"
+	(text "RFID outside signal"
 		(exclude_from_sim no)
 		(at 23.622 91.186 0)
 		(effects
@@ -15169,7 +15169,7 @@
 		)
 		(uuid "674336c0-f2d0-4e6c-8cdc-f2c730422702")
 	)
-	(text "RFID Outside sleep\n"
+	(text "RFID Inside sleep\n"
 		(exclude_from_sim no)
 		(at 236.982 91.694 0)
 		(effects
@@ -20552,7 +20552,7 @@
 		)
 		(uuid "ff451bad-a89b-444f-a0f6-685a6408614e")
 	)
-	(label "IN_ANT2"
+	(label "OUT_ANT2"
 		(at 48.26 41.91 0)
 		(effects
 			(font
@@ -20562,7 +20562,7 @@
 		)
 		(uuid "1e8a97cf-edf6-42e2-86f5-dfd786470510")
 	)
-	(label "OUT_ANT2"
+	(label "IN_ANT2"
 		(at 341.63 86.36 180)
 		(effects
 			(font
@@ -20572,7 +20572,7 @@
 		)
 		(uuid "3a910951-db87-4aa3-a720-9471d1b7355b")
 	)
-	(label "IN_ANT2"
+	(label "OUT_ANT2"
 		(at 66.04 86.36 180)
 		(effects
 			(font
@@ -20582,7 +20582,7 @@
 		)
 		(uuid "4bf12639-de07-4eda-9657-f2582a66ad06")
 	)
-	(label "OUT_NODE"
+	(label "IN_NODE"
 		(at 326.39 49.53 270)
 		(effects
 			(font
@@ -20592,7 +20592,7 @@
 		)
 		(uuid "7361b04e-ae97-460e-871f-c9c96d4f1c6b")
 	)
-	(label "IN_NODE"
+	(label "OUT_NODE"
 		(at 48.26 49.53 270)
 		(effects
 			(font
@@ -20602,7 +20602,7 @@
 		)
 		(uuid "82137ae6-684c-404b-b96c-d88e92ad95a4")
 	)
-	(label "OUT_NODE"
+	(label "IN_NODE"
 		(at 361.95 63.5 180)
 		(effects
 			(font
@@ -20612,7 +20612,7 @@
 		)
 		(uuid "9db3b61f-9c11-4a7f-a1a4-722daacbbd02")
 	)
-	(label "OUT_ANT2"
+	(label "IN_ANT2"
 		(at 326.39 41.91 0)
 		(effects
 			(font
@@ -20622,7 +20622,7 @@
 		)
 		(uuid "abbaa622-ca20-4d81-b625-59bfc6459e75")
 	)
-	(label "IN_NODE"
+	(label "OUT_NODE"
 		(at 86.36 63.5 180)
 		(effects
 			(font
@@ -20632,7 +20632,7 @@
 		)
 		(uuid "d80ad815-b942-45c7-8dfd-1f68b3f39670")
 	)
-	(global_label "RFID_Outside_3.3VCLK"
+	(global_label "RFID_Inside_3.3VCLK"
 		(shape input)
 		(at 346.71 109.22 180)
 		(effects
@@ -20654,7 +20654,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Inside_3.3VCLK"
+	(global_label "RFID_Outside_3.3VCLK"
 		(shape input)
 		(at 189.23 54.61 180)
 		(effects
@@ -20764,7 +20764,7 @@
 			)
 		)
 	)
-	(global_label "RFID-Outside-EN"
+	(global_label "RFID-Inside-EN"
 		(shape input)
 		(at 299.72 110.49 0)
 		(effects
@@ -20786,7 +20786,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Inside_3.3VDMOD"
+	(global_label "RFID_Outside_3.3VDMOD"
 		(shape input)
 		(at 189.23 52.07 180)
 		(effects
@@ -20832,7 +20832,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Inside_3.3VCLK"
+	(global_label "RFID_Outside_3.3VCLK"
 		(shape input)
 		(at 36.83 111.76 180)
 		(effects
@@ -20900,7 +20900,7 @@
 			)
 		)
 	)
-	(global_label "RFID-Inside-EN"
+	(global_label "RFID-Outside-EN"
 		(shape input)
 		(at 170.18 111.76 0)
 		(effects
@@ -20922,7 +20922,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Outside_5VDMOD"
+	(global_label "RFID_Inside_5VDMOD"
 		(shape input)
 		(at 377.19 138.43 0)
 		(effects
@@ -20966,7 +20966,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Inside_5VCLK"
+	(global_label "RFID_Outside_5VCLK"
 		(shape input)
 		(at 48.26 22.86 180)
 		(effects
@@ -20988,7 +20988,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Outside_3v3VDMOD"
+	(global_label "RFID_Inside_3.3VDMOD"
 		(shape input)
 		(at 347.98 138.43 180)
 		(effects
@@ -21032,7 +21032,7 @@
 			)
 		)
 	)
-	(global_label "RFID-Outside-SHDN"
+	(global_label "RFID-Inside-SHDN"
 		(shape input)
 		(at 369.57 31.75 0)
 		(effects
@@ -21054,7 +21054,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Outside_5VCLK"
+	(global_label "RFID_Inside_5VCLK"
 		(shape input)
 		(at 325.12 22.86 180)
 		(effects
@@ -21100,7 +21100,7 @@
 			)
 		)
 	)
-	(global_label "RFID-Inside-SHDN"
+	(global_label "RFID-Outside-SHDN"
 		(shape input)
 		(at 92.71 31.75 0)
 		(effects
@@ -21122,7 +21122,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Outside_3v3VDMOD"
+	(global_label "RFID_Inside_3.3VDMOD"
 		(shape input)
 		(at 189.23 39.37 180)
 		(effects
@@ -21144,7 +21144,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Inside_5VDMOD"
+	(global_label "RFID_Outside_5VDMOD"
 		(shape input)
 		(at 92.71 34.29 0)
 		(effects
@@ -21188,7 +21188,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Outside_3.3VCLK"
+	(global_label "RFID_Inside_3.3VCLK"
 		(shape input)
 		(at 189.23 41.91 180)
 		(effects
@@ -21210,7 +21210,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Inside_5VCLK"
+	(global_label "RFID_Outside_5VCLK"
 		(shape input)
 		(at 67.31 111.76 0)
 		(effects
@@ -21278,7 +21278,7 @@
 			)
 		)
 	)
-	(global_label "RFID-Outside-EN"
+	(global_label "RFID-Inside-EN"
 		(shape input)
 		(at 226.06 52.07 0)
 		(effects
@@ -21300,7 +21300,7 @@
 			)
 		)
 	)
-	(global_label "RFID-Inside-EN"
+	(global_label "RFID-Outside-EN"
 		(shape input)
 		(at 189.23 49.53 180)
 		(effects
@@ -21322,7 +21322,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Outside_5VDMOD"
+	(global_label "RFID_Inside_5VDMOD"
 		(shape input)
 		(at 369.57 34.29 0)
 		(effects
@@ -21344,7 +21344,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Outside_5VCLK"
+	(global_label "RFID_Inside_5VCLK"
 		(shape input)
 		(at 375.92 109.22 0)
 		(effects
@@ -21388,7 +21388,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Inside_3.3VDMOD"
+	(global_label "RFID_Outside_3.3VDMOD"
 		(shape input)
 		(at 39.37 140.97 180)
 		(effects
@@ -21410,7 +21410,7 @@
 			)
 		)
 	)
-	(global_label "RFID_Inside_5VDMOD"
+	(global_label "RFID_Outside_5VDMOD"
 		(shape input)
 		(at 69.85 140.97 0)
 		(effects
@@ -21476,7 +21476,7 @@
 			)
 		)
 	)
-	(global_label "RFID-Outside-SHDN"
+	(global_label "RFID-Inside-SHDN"
 		(shape input)
 		(at 248.92 107.95 180)
 		(effects
@@ -21498,7 +21498,7 @@
 			)
 		)
 	)
-	(global_label "RFID-Inside-SHDN"
+	(global_label "RFID-Outside-SHDN"
 		(shape input)
 		(at 119.38 109.22 180)
 		(effects

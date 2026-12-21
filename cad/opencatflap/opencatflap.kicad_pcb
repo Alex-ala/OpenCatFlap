@@ -265,6 +265,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb082846-5485-42bd-a32c-bee965273644")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/59e550ff-c402-42ff-b993-7956eadcfa07")
 		(sheetname "/")
@@ -671,6 +684,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93cd9c94-d5dc-4555-ad0a-c8e82749790a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/67d58063-f173-443d-97be-8e74b2a05bcd")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -836,7 +862,7 @@
 			(at -1.05 0.955 90)
 			(size 0.6 1.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Outside_3.3VCLK")
+			(net "RFID_Inside_3.3VCLK")
 			(pinfunction "S_2")
 			(pintype "unspecified")
 			(thermal_bridge_angle 45)
@@ -846,7 +872,7 @@
 			(at 1.05 0 90)
 			(size 0.6 1.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Outside_5VCLK")
+			(net "RFID_Inside_5VCLK")
 			(pinfunction "D_3")
 			(pintype "unspecified")
 			(thermal_bridge_angle 45)
@@ -975,6 +1001,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a200e336-aa11-408b-b82f-553f9fae79c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78de4a0e-5246-47fd-8c38-9927c2cc6c22")
 			(effects
 				(font
 					(size 1 1)
@@ -1205,7 +1244,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "RFID-Outside-EN")
+			(net "RFID-Inside-EN")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "62679ecc-351c-462f-aeda-145aa1e8e999")
@@ -1452,6 +1491,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d5658ca-46ec-4520-852e-4e4532a4559a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6d9106a5-9d9e-4fc1-b371-c3e864360fac")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -1672,6 +1724,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4c89620b-2f18-4d92-a82b-522a05edca6f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89427f02-1e8a-401f-ae8b-4675a80c9c13")
 			(effects
 				(font
 					(size 1 1)
@@ -2183,6 +2248,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecb911e9-4806-48d7-859d-edf8f0b2ea3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CONN_S2B-PH-K-S_JST")
 		(path "/9b585cf9-9da5-4022-8813-785edc15868a")
 		(sheetname "/")
@@ -2513,6 +2591,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9adcff3d-0265-4356-84d3-c642d97f9387")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0f986c3b-2bb5-4aa5-8d7d-6c698960416c")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -2727,6 +2818,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c675e66-cc8c-4a74-819b-3a25c7ba0b57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/180aace1-c929-41f4-a67c-92c27deac64b")
 		(sheetname "/")
@@ -2797,7 +2901,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pintype "passive")
 			(uuid "35393de9-7b65-4823-ad12-afbaf82764ff")
 		)
@@ -2950,6 +3054,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "58757a54-d533-4bfa-997c-c408c8fdf593")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb3bb152-291a-439c-852d-bd8e1230bcf3")
 			(effects
 				(font
 					(size 1 1)
@@ -3248,6 +3365,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f97c492-a60b-4500-9e5f-bab15bd427ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fae3a762-c722-4fe8-a775-176b488752fe")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -3475,6 +3605,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "564560cd-e656-498d-896c-7854c5d6920e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/62712f69-1cd3-4d4c-82fe-0d5dc5b2c5c8")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -3544,7 +3687,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID-Inside-EN")
+			(net "RFID-Outside-EN")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "6b55639b-ce9d-4f35-b9d4-4b3b0bcef622")
@@ -3689,6 +3832,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e96d30fd-8a90-4a57-9ca7-7f2207ac994d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/771fd076-b8e0-4047-adbc-fdbe8541823f")
 		(sheetname "/")
@@ -3759,7 +3915,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pintype "passive")
 			(uuid "7b201d9f-d14c-4f89-8564-db7cdff47b18")
 		)
@@ -3911,6 +4067,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "06982d4e-8074-4384-bd2a-9608b9a14399")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "852b7c74-f135-4ee9-b0a9-82d0dc1d51fa")
 			(effects
 				(font
 					(size 1 1)
@@ -4074,7 +4243,7 @@
 			(at -0.974999 -0.650001 270)
 			(size 0.299999 0.449999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID-Outside-SHDN")
+			(net "RFID-Inside-SHDN")
 			(pinfunction "VOUT_1")
 			(pintype "unspecified")
 			(uuid "1e138de4-2d3d-4eec-9d0b-413acabff147")
@@ -4083,7 +4252,7 @@
 			(at -0.974999 0 270)
 			(size 0.299999 0.449999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID-Outside-SHDN")
+			(net "RFID-Inside-SHDN")
 			(pinfunction "QOD_2")
 			(pintype "unspecified")
 			(uuid "b15460ee-bd3f-40e9-8abf-8726c513b6a2")
@@ -4110,7 +4279,7 @@
 			(at 0.974999 0 270)
 			(size 0.299999 0.449999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID-Outside-EN")
+			(net "RFID-Inside-EN")
 			(pinfunction "EN/UVLO_5")
 			(pintype "unspecified")
 			(uuid "205a87d1-69a2-477d-a210-ff7a2c143859")
@@ -4263,6 +4432,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f35b6733-31b3-497c-9dbf-3621c050140a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/81ff0830-cb46-43c7-a3e9-afb89781181c")
 		(sheetname "/")
@@ -4333,7 +4515,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pintype "passive")
 			(uuid "ebe29371-1ee8-45c2-93f1-3f8a043a3473")
 		)
@@ -4470,6 +4652,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fbf4d905-17b2-4406-9c79-06b9f5f17912")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3549a6f9-cae2-450b-9a22-50e966cbff6c")
 			(effects
 				(font
 					(size 1 1)
@@ -4807,6 +5002,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f788915-1e99-4c64-864e-7f0513b08574")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/1a7d610e-b0ba-49b1-b293-d33cd5ebf596")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -4876,7 +5084,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "178bb31c-10c1-4097-927e-69746f9506a4")
@@ -4886,7 +5094,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "2_2")
 			(pintype "unspecified")
 			(uuid "1a2120ef-bfae-4e02-80bb-51de18009e3e")
@@ -5027,6 +5235,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2d9eeb46-8734-4a89-b591-3ea323e3080c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a3f6134-1f60-44cd-9c3f-e778687b8e7e")
 			(effects
 				(font
 					(size 1 1)
@@ -5261,6 +5482,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd56b6c5-b66a-4760-8f97-f06fe0fd3c9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a938c6e9-a21c-401e-94b7-2a4813d8b1b5")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -5488,6 +5722,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fefbdd58-2e9f-4dd5-ab24-34a2c64e4b7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f59fadd-37c2-493b-9c06-672ef7cbe6e8")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -5695,6 +5942,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ede9157c-713e-49d3-894a-20c0404f9041")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70f62ba5-ddf5-4755-b830-482dae5b1b78")
 			(effects
 				(font
 					(size 1 1)
@@ -6152,6 +6412,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b0fac61-3c5d-4389-bab9-ec46b098bfeb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6ebc199e-dfcd-4397-b3fe-b559accfdb50")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -6379,6 +6652,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d64aa1b3-e182-41cb-89f4-8e0e858bf11d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/8753e9c5-f62e-4918-85dc-653ada7d1b92")
 		(sheetname "/")
@@ -6586,6 +6872,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "59eeffff-82a8-48cb-bee4-2cc864784602")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfc483f0-0006-442a-b051-510d054d6948")
 			(effects
 				(font
 					(size 1 1)
@@ -6921,6 +7220,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "342028ce-4652-4eaa-b1e9-962fd148c214")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ed3e75f7-2d2f-4470-95a4-a28856d0fa5d")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -7148,6 +7460,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8521f849-2e43-4a35-b169-78c9ac12520a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a57b2139-b164-47a1-b97b-7e1cfd9738c2")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -7217,7 +7542,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID_Inside_3.3VCLK")
+			(net "RFID_Outside_3.3VCLK")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "7ce00f99-8bbd-46ae-b753-8948e0f531a9")
@@ -7375,6 +7700,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "721b8364-4280-41c6-b679-6f719d9507f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/70863c1a-1cde-4c95-97b4-c47bf9455792")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -7444,7 +7782,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID_Outside_5VCLK")
+			(net "RFID_Inside_5VCLK")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "0c71e24e-d1fb-4dbe-8420-2e540c9063d7")
@@ -7589,6 +7927,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1d05dc3-6c77-4fc0-8997-18e007112f87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fefb543e-3f5d-4947-9b9b-c77b16afd8ca")
 		(sheetname "/")
@@ -7659,7 +8010,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pintype "passive")
 			(uuid "e2367174-fca5-4bc8-b39c-f6ed61dafa7d")
 		)
@@ -7812,6 +8163,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "40816b73-b938-48c6-85d0-97d555ccfef9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56aea4fc-73cf-45e6-85df-b461e964e663")
 			(effects
 				(font
 					(size 1 1)
@@ -8110,6 +8474,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37dbb932-2df3-4a37-8d27-a7ab9b791eb4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/43b72693-695b-455d-b22b-be4b4cc34127")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -8337,6 +8714,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db58b159-62a8-482a-b970-fdbfa960bd23")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6994857c-5ad1-403b-9373-7ab1a5420ed4")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -8406,7 +8796,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID_Outside_5VDMOD")
+			(net "RFID_Inside_5VDMOD")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "f00605bb-d04c-48b5-a91c-7fe47f5d516a")
@@ -8557,6 +8947,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "81ecc801-823a-472b-9246-c63c1571253c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b397415-aa1a-4e45-9a1c-7b24568e3250")
 			(effects
 				(font
 					(size 1 1)
@@ -8790,6 +9193,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b192947-f182-4cc9-96bb-10e229704b56")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2fea5796-ff64-4003-acc1-fd6edf0e27cc")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -9012,6 +9428,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c3d86d00-1a48-4117-abe6-46b9d1c8ad98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3da8424-653a-47a4-8a05-25e02626fa2d")
 			(effects
 				(font
 					(size 1 1)
@@ -9423,6 +9852,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8935be53-1e2e-43c2-8917-2ca16e638cdd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a16eb8d5-7445-4d43-b065-2229d13ad446")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -9643,6 +10085,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3abe5c1b-7a92-4ba7-a2bf-356a62499072")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99c64bd5-06be-498e-94ee-6e517b53c089")
 			(effects
 				(font
 					(size 1 1)
@@ -9877,6 +10332,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2d1c48e-8e1c-4f4d-8634-42aa7a783861")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/54841436-dd9d-41e5-bdb3-052bf17ab69e")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -10082,6 +10550,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ac6a517c-910c-47df-96fe-89dc6d7b27f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d73985c-a62d-4205-8252-c6602b35bb10")
 			(effects
 				(font
 					(size 1 1)
@@ -10413,6 +10894,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b0818f27-8644-4fe0-8151-820777208db7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "442108d0-e1f2-48d3-a06d-6f0490ff1585")
 			(effects
 				(font
 					(size 1 1)
@@ -10870,6 +11364,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0bd2b15-f580-4ff9-b126-225d27080872")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c51cb11b-d40f-4e99-8c3e-3eb03de9056a")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -10939,7 +11446,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID_Inside_3.3VDMOD")
+			(net "RFID_Outside_3.3VDMOD")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "4e7b7fcd-a797-4559-bff2-228cfc3d0a69")
@@ -11084,6 +11591,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ded4b824-dd87-4e7c-a2c8-93455d8e97be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a8a3ffe7-af88-4252-bd95-4c9426ad015c")
 		(sheetname "/")
@@ -11154,7 +11674,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pintype "passive")
 			(uuid "c9053c07-b7a6-4fb2-9c4d-07cbce92d2df")
 		)
@@ -11303,6 +11823,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e8a915ad-8907-436a-b4b9-d37708b6a9e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1479d84-d604-4e59-ad3e-52c1ed1113dd")
 			(effects
 				(font
 					(size 1 1)
@@ -11524,6 +12057,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c47bea8-ced8-476a-99ef-91dbdf76cf66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/dd2faf3a-32d7-448e-8e5a-79c688c6e56e")
 		(sheetname "/")
@@ -11705,7 +12251,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "2f87e80c-eae7-4f0f-a526-0187efd5ceb4")
@@ -11727,7 +12273,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "1d1fbd6f-e22f-4e75-b202-43dbc3be404a")
@@ -11749,7 +12295,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "43154ee6-bb3a-4216-9a2b-3a5815c50a82")
@@ -11771,7 +12317,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "Pin_8_8")
 			(pintype "passive")
 			(uuid "d47d8efc-197b-4fd5-b30a-7f6e307b2876")
@@ -11793,7 +12339,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "7a9d1fc9-6893-4312-a714-55e7bdd2af4c")
@@ -11815,7 +12361,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "Pin_12_12")
 			(pintype "passive")
 			(uuid "1f5bee9b-9f4c-43e5-8d90-30c3a37effc7")
@@ -11956,6 +12502,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "11cb6673-7105-42dc-9555-882148903a3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c749199-58f3-4322-966e-9b1ef26dca86")
 			(effects
 				(font
 					(size 1 1)
@@ -12184,6 +12743,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e070f343-3d87-4f23-9c29-a259e41ee592")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e157c658-676e-4032-970e-3e677fba0a01")
 			(effects
 				(font
 					(size 1 1)
@@ -12580,6 +13152,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d52e171-a667-48da-a2f9-f0defa0200dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9991291d-4518-4839-8596-59898818b4eb")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -12911,6 +13496,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4677341d-136b-4302-8a9d-26c26eab0109")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f5778437-0e3f-4b23-a0e2-34dcf817ad31")
 		(sheetname "/")
@@ -12981,7 +13579,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pintype "passive")
 			(uuid "0ac4b128-7537-4bd7-840e-972f03a30601")
 		)
@@ -13137,6 +13735,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80af2656-323e-4857-997e-4197d7fc10b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2f17c4a2-f709-4966-bdca-817a5fbceead")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -13216,7 +13827,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pinfunction "2_2")
 			(pintype "unspecified")
 			(uuid "aa56eede-c9d6-4fca-bd4a-f61b511aca19")
@@ -13364,6 +13975,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "baaa125b-f354-4377-8bbe-c61c254d9d6e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/1abde466-b671-4c21-926a-f2c3f7a5b5f6")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -13433,7 +14057,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID_Inside_5VCLK")
+			(net "RFID_Outside_5VCLK")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "e212ccfa-b3d4-4084-9c67-1f78360dd0fe")
@@ -13578,6 +14202,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c95cd700-fab8-4b54-acee-0d886512a94e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/2067a5d5-6314-4817-b210-c688476abeff")
 		(sheetname "/")
@@ -13648,7 +14285,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pintype "passive")
 			(uuid "36022d3b-5d1e-43f5-b828-15e1c4786976")
 		)
@@ -13791,6 +14428,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27bc9cc0-c83b-470e-9884-3833216b8af2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/47317f2c-683f-48b2-a6a8-4d337cea1d6f")
 		(sheetname "/")
@@ -13861,7 +14511,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pintype "passive")
 			(uuid "75745ae5-22c1-4241-8fc8-66b695603ccd")
 		)
@@ -14010,6 +14660,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b0814faf-e3b8-4c58-a839-bf1e99fb9bd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4905832-66d7-4d0b-8651-acde48b46dfc")
 			(effects
 				(font
 					(size 1 1)
@@ -14245,6 +14908,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a94ffff0-5f2b-4cbf-974a-697a0308eabf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/efd411f2-4464-4f93-b749-0822244f2a5e")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -14410,7 +15086,7 @@
 			(at -1.05 0.955 270)
 			(size 0.6 1.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Inside_3.3VDMOD")
+			(net "RFID_Outside_3.3VDMOD")
 			(pinfunction "S_2")
 			(pintype "unspecified")
 			(thermal_bridge_angle 45)
@@ -14420,7 +15096,7 @@
 			(at 1.05 0 270)
 			(size 0.6 1.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Inside_5VDMOD")
+			(net "RFID_Outside_5VDMOD")
 			(pinfunction "D_3")
 			(pintype "unspecified")
 			(thermal_bridge_angle 45)
@@ -14562,6 +15238,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "24cbbc97-6c4a-49cb-af15-7637ff01a4a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "146ef9c5-9a5a-4590-b1ef-4446d3f64ea7")
 			(effects
 				(font
 					(size 1 1)
@@ -14796,6 +15485,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5025a11-47a0-469d-8404-c747e8afbc28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/1385fb34-558a-4543-9ef5-cb278bf50f8e")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -14865,7 +15567,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID_Inside_5VDMOD")
+			(net "RFID_Outside_5VDMOD")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "9ba08915-8444-41f4-b035-bf13dcf37d96")
@@ -15071,6 +15773,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4f11ac08-9b20-4778-82e2-b2d7da4b3c84")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fac9fa2d-6bb2-4634-8c49-43fe465df312")
 			(effects
 				(font
 					(size 1 1)
@@ -15400,6 +16115,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "db063f28-5a0b-4a52-9fdd-438982e721df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2e37162-7cea-43cd-9ad7-e2d453bce675")
 			(effects
 				(font
 					(size 1 1)
@@ -15748,6 +16476,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e87c9c26-537a-4cdd-8846-a5649c8a1079")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/3fe619d6-b311-4b50-b4d1-6fd6b4cb0b87")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -15968,6 +16709,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "640e0771-2bb0-43cb-ad0e-c643fa5bf18b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f4600f8-d804-4a48-bf7b-5e3bdaf3917c")
 			(effects
 				(font
 					(size 1 1)
@@ -16304,7 +17058,7 @@
 			(at -3.175 2.6 90)
 			(size 0.6 2.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Inside_5VCLK")
+			(net "RFID_Outside_5VCLK")
 			(pinfunction "2_2")
 			(pintype "unspecified")
 			(solder_mask_margin 0.102)
@@ -16344,7 +17098,7 @@
 			(at 1.905 2.6 90)
 			(size 0.6 2.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "6_6")
 			(pintype "unspecified")
 			(solder_mask_margin 0.102)
@@ -16414,7 +17168,7 @@
 			(at -0.635 -2.6 90)
 			(size 0.6 2.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Inside_5VDMOD")
+			(net "RFID_Outside_5VDMOD")
 			(pinfunction "13_13")
 			(pintype "unspecified")
 			(solder_mask_margin 0.102)
@@ -16424,7 +17178,7 @@
 			(at -1.905 -2.6 90)
 			(size 0.6 2.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID-Inside-SHDN")
+			(net "RFID-Outside-SHDN")
 			(pinfunction "14_14")
 			(pintype "unspecified")
 			(solder_mask_margin 0.102)
@@ -16577,6 +17331,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0d1ca6c7-5832-44fc-8e97-2f452836a1d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38770fdb-ff20-4f39-937a-92b582f3faa2")
 			(effects
 				(font
 					(size 1 1)
@@ -16988,6 +17755,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83dd915c-1b59-44e2-a8e0-7dc3fd890c54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e21bcf57-b2b3-4323-86d1-9d8dec1cd773")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -17215,6 +17995,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69e64079-2d01-43e0-b490-5c4e55f66044")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fd6eddfb-439e-4101-a537-a65a5629275c")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -17284,7 +18077,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID-Outside-EN")
+			(net "RFID-Inside-EN")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "bf3eb938-331e-4537-bf77-d78c187104ec")
@@ -17435,6 +18228,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "079333d7-5b9e-42b9-bfdf-291059b1874a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0818df70-cb6b-413d-854d-64b12328fd66")
 			(effects
 				(font
 					(size 1 1)
@@ -17665,6 +18471,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "06d7f5d6-6a0f-4c7e-bf7f-6a5772658c18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "005343c1-d420-49e3-b2c7-dbfd1e58f221")
 			(effects
 				(font
 					(size 1 1)
@@ -18323,6 +19142,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daf4043f-52f3-46db-a5e3-dea52f198271")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9d222526-325f-4e26-9cef-d2f59987e012")
 		(sheetname "/")
@@ -18542,6 +19374,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7874f4c8-2cd0-4cd3-badf-657ef7101960")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ad00f31-3cb4-4723-8421-81cbfc1dc412")
 			(effects
 				(font
 					(size 1 1)
@@ -18889,6 +19734,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88d64e89-c0eb-4ba1-8457-c1b6e9cb23ee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5714b5ba-8b6f-40fa-8dc1-8c654123b876")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -19161,6 +20019,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a8c12127-5de8-45b1-84a9-cc1879fdae25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42523375-c39a-47a1-93ee-f9c871d87792")
 			(effects
 				(font
 					(size 1 1)
@@ -19498,6 +20369,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fabdda3a-0f73-4d10-9abb-33e3fc0bde81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/cb74d9f8-c6cb-4189-bde9-0be332af779d")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -19567,7 +20451,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "8252ce17-1408-4612-af41-9f9e3ab8a6ca")
@@ -19577,7 +20461,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "2_2")
 			(pintype "unspecified")
 			(uuid "12785441-f5b3-409a-ac69-3abb4bf3b068")
@@ -19718,6 +20602,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d00fac7-f3d3-4f7f-a976-83adef4cacbc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10dfc26d-43ba-49ee-b50a-41bca97a13a5")
 			(effects
 				(font
 					(size 1 1)
@@ -19952,6 +20849,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd9dded6-ab0f-4637-9cb2-820dad959f36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/827a0e6c-6fb8-44a5-b912-8375239a2534")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -20161,6 +21071,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0fb3cc4f-8ee9-43ca-8c90-4efaf25d873e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc211afd-4867-4d74-8211-746c079377fe")
 			(effects
 				(font
 					(size 1 1)
@@ -20388,6 +21311,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "68cc99ae-4b58-4f41-9146-bfeda12c8d9b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a91463a-4f2a-4140-9e4c-aba8536c25bc")
 			(effects
 				(font
 					(size 1 1)
@@ -20624,6 +21560,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ee9472d-d2ed-4408-9617-dec521e1be2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a42ab14a-f33b-4726-8eb5-7a6318bb58fe")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -20789,7 +21738,7 @@
 			(at -1.05 0.955 90)
 			(size 0.6 1.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Outside_3v3VDMOD")
+			(net "RFID_Inside_3.3VDMOD")
 			(pinfunction "S_2")
 			(pintype "unspecified")
 			(thermal_bridge_angle 45)
@@ -20799,7 +21748,7 @@
 			(at 1.05 0 90)
 			(size 0.6 1.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Outside_5VDMOD")
+			(net "RFID_Inside_5VDMOD")
 			(pinfunction "D_3")
 			(pintype "unspecified")
 			(thermal_bridge_angle 45)
@@ -20941,6 +21890,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "59a031a4-1d85-4cbd-9bb4-e41eb2bcaecc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e90cbc17-773d-4f0e-ba7f-9dcc71abb254")
 			(effects
 				(font
 					(size 1 1)
@@ -21162,6 +22124,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f954a5e-9b6f-4885-b175-4a2c5736e651")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/7976ea45-73e8-4a4e-8654-2ece4ec29a98")
 		(sheetname "/")
@@ -21232,7 +22207,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pintype "passive")
 			(uuid "3dfc19ac-24c2-4e95-9478-e14217ce2d3f")
 		)
@@ -21381,6 +22356,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e01ac11f-e5ec-4251-9981-41757f5ea8f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d23aa90e-9c4a-451d-b126-61d791ef2213")
 			(effects
 				(font
 					(size 1 1)
@@ -21608,6 +22596,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ef89762c-b7e0-4bfc-929f-d74fd120e24c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84653dc0-7cbb-49f7-aaee-16c168ac97ee")
 			(effects
 				(font
 					(size 1 1)
@@ -22131,6 +23132,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95454c2c-dfbc-4915-bede-e44d5c3db5ad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5fe17d99-83cf-41dd-a5bc-e9f6c4c981a4")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -22358,6 +23372,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aef06247-0674-495e-9707-bd3896204eaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0ec82402-1c01-4c99-93b9-fdbf078cc561")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -22427,7 +23454,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID_Outside_3.3VCLK")
+			(net "RFID_Inside_3.3VCLK")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "40b6018c-dda2-4f0f-b6ef-b30ae123114c")
@@ -22654,6 +23681,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a692d26-d760-4d24-804a-f76ec728d4e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9953de74-c1c3-4e68-aead-7106a8b1f37f")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -22819,7 +23859,7 @@
 			(at -1.05 0.955 90)
 			(size 0.6 1.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Inside_3.3VCLK")
+			(net "RFID_Outside_3.3VCLK")
 			(pinfunction "S_2")
 			(pintype "unspecified")
 			(thermal_bridge_angle 45)
@@ -22829,7 +23869,7 @@
 			(at 1.05 0 90)
 			(size 0.6 1.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Inside_5VCLK")
+			(net "RFID_Outside_5VCLK")
 			(pinfunction "D_3")
 			(pintype "unspecified")
 			(thermal_bridge_angle 45)
@@ -22975,6 +24015,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a78d31d1-93ea-4ef6-afff-2748239cbed3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6c17f97-3c75-4858-8d2d-d976431e9570")
 			(effects
 				(font
 					(size 1 1)
@@ -23340,6 +24393,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d0fb32c-11b8-44a7-8e71-9c00e2efa744")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/42f24127-8b46-4699-863b-65a9206957f2")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -23555,6 +24621,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26f447ad-73d1-468f-a334-4125376867d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CONN_S2B-PH-K-S_JST")
 		(path "/7e13d3ad-9445-42e9-a77c-bcafb798fad2")
 		(sheetname "/")
@@ -23726,7 +24805,7 @@
 			(drill 0.8128)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "299ec509-98db-431d-b0e4-7a3b80dc5224")
@@ -23865,6 +24944,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9f0195be-684a-45e2-ade0-6fe204c3afea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "180c9148-1ab6-491b-b0b8-130d0c828f7e")
 			(effects
 				(font
 					(size 1 1)
@@ -24086,6 +25178,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a70665c-98a8-4e48-87dc-4c03e8184343")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/b4075966-f24c-4978-80a2-2673db807803")
 		(sheetname "/")
@@ -24156,7 +25261,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pintype "passive")
 			(uuid "170bd5f5-f6a0-4fe1-8638-5c7737534feb")
 		)
@@ -24312,6 +25417,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a1da7a1-9e35-4c19-8054-86276fd6cddc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/681a058c-15a9-4db0-ba57-b570c378e116")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -24381,7 +25499,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "5c9cfa60-6275-4403-b6cd-6fa710aca0a8")
@@ -24391,7 +25509,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "2_2")
 			(pintype "unspecified")
 			(uuid "132b7060-f9d9-4e1d-b4a6-adad08fb91a1")
@@ -24535,6 +25653,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8856071f-7971-4355-8f12-3c835db65fa2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b35c06e3-62d7-4b64-9e09-842d8df0a6c3")
 			(effects
 				(font
 					(size 1 1)
@@ -25559,6 +26690,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e4fdc51-42e0-4246-9024-ab24280747d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c2eb6124-e58b-4f35-8fbe-3186a2e2533a")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -25786,6 +26930,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0232f7e0-db1e-4af7-8331-3461449c1c08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6de2fece-63bf-4e10-a67e-4328792800cc")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -26000,6 +27157,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba7372df-5529-432f-9dbd-d7e4e04f0bd1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/8ed6dd27-c4b4-4d88-a30d-db445c23458c")
 		(sheetname "/")
@@ -26070,7 +27240,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pintype "passive")
 			(uuid "a87b500f-08ef-48ab-a6e9-6961b012292d")
 		)
@@ -26219,6 +27389,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dd50a04b-63a5-4f70-9625-eb119f5455aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b4ee8d4-0aa2-44c1-a7cb-a059df58e6f4")
 			(effects
 				(font
 					(size 1 1)
@@ -26453,6 +27636,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05f09e70-2e3f-4b69-8237-8dfdd44fc7c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/3882e001-dde6-4d8e-8d30-b06673440771")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -26673,6 +27869,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "95eacedb-8b7a-436d-8b7a-af80b1e05962")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0609ac8-c26e-4086-8a9c-3d22fb180c16")
 			(effects
 				(font
 					(size 1 1)
@@ -26907,6 +28116,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b63d826-483c-4d95-a7d9-0ee3577d617e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/821664eb-3df5-4305-b6ae-d33e91c76bdb")
 		(sheetname "/")
@@ -27133,6 +28355,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c69dcd9-2143-4b42-8041-9c647ad3f5be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8d96d7e2-cdd3-4af4-8d2c-c13a9b9f0018")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -27202,7 +28437,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "a632103b-e58f-4ec8-8ac5-ed6d4c146f16")
@@ -27212,7 +28447,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_ANT2")
+			(net "/OUT_ANT2")
 			(pinfunction "2_2")
 			(pintype "unspecified")
 			(uuid "0d47f576-edaa-4b96-939e-83221949b667")
@@ -27354,6 +28589,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "31643a2e-e008-4685-ae23-4f382d820fef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2edc94e1-369d-439d-b02a-fa2ba82eab5a")
 			(effects
 				(font
 					(size 1 1)
@@ -27532,7 +28780,7 @@
 			(drill 0.8128)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "2b7630f6-e869-4000-8aae-d13e60553094")
@@ -27684,6 +28932,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e39a094b-afd0-448e-a4c7-b1b1caeaa1aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a316a9b1-6766-4a6b-ac9c-1cf2796a3960")
 			(effects
 				(font
 					(size 1 1)
@@ -27918,6 +29179,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19de3af9-7a8b-4c38-927f-006c2da0f3f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c0ea5f43-2340-423f-9e38-14f943de9da4")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -28145,6 +29419,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b4c057e-cbe6-4e53-beec-a545f2ad6819")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b629d604-3e7c-4f60-92a0-7d50c5944da9")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -28214,7 +29501,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "RFID_Outside_3v3VDMOD")
+			(net "RFID_Inside_3.3VDMOD")
 			(pinfunction "1_1")
 			(pintype "unspecified")
 			(uuid "2b8d8299-25c9-472b-9c80-7baf09317f22")
@@ -28364,6 +29651,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c3e6c39b-f2a3-4fea-8f3f-bdfb6fffe9d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05cc9bd5-7cd1-4792-b783-ab5e7165affa")
 			(effects
 				(font
 					(size 1 1)
@@ -28591,6 +29891,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4389fbca-b6b9-4b28-8d46-203a074f728c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b9543c6-8844-4bb9-a4c2-dd72874ef662")
 			(effects
 				(font
 					(size 1 1)
@@ -28927,7 +30240,7 @@
 			(at -3.175 2.6 180)
 			(size 0.6 2.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Outside_5VCLK")
+			(net "RFID_Inside_5VCLK")
 			(pinfunction "2_2")
 			(pintype "unspecified")
 			(solder_mask_margin 0.102)
@@ -28967,7 +30280,7 @@
 			(at 1.905 2.6 180)
 			(size 0.6 2.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "6_6")
 			(pintype "unspecified")
 			(solder_mask_margin 0.102)
@@ -29037,7 +30350,7 @@
 			(at -0.635 -2.6 180)
 			(size 0.6 2.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID_Outside_5VDMOD")
+			(net "RFID_Inside_5VDMOD")
 			(pinfunction "13_13")
 			(pintype "unspecified")
 			(solder_mask_margin 0.102)
@@ -29047,7 +30360,7 @@
 			(at -1.905 -2.6 180)
 			(size 0.6 2.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID-Outside-SHDN")
+			(net "RFID-Inside-SHDN")
 			(pinfunction "14_14")
 			(pintype "unspecified")
 			(solder_mask_margin 0.102)
@@ -29198,6 +30511,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6389c57c-9d71-4a3e-80b5-c49b77848eee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4aad9482-700e-4c3b-9c0c-2b441507a688")
 			(effects
 				(font
 					(size 1 1)
@@ -29435,6 +30761,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96063cfb-2e8f-4007-bc40-50b50a2736b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/7a21bc48-00ab-4461-b2d5-81866aa93d64")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -29591,7 +30930,7 @@
 			(at -0.974999 -0.650001 180)
 			(size 0.299999 0.449999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID-Inside-SHDN")
+			(net "RFID-Outside-SHDN")
 			(pinfunction "VOUT_1")
 			(pintype "unspecified")
 			(uuid "d4d55968-b633-4568-ba0c-6ee0ef15dc61")
@@ -29600,7 +30939,7 @@
 			(at -0.974999 0 180)
 			(size 0.299999 0.449999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID-Inside-SHDN")
+			(net "RFID-Outside-SHDN")
 			(pinfunction "QOD_2")
 			(pintype "unspecified")
 			(uuid "c8769bba-013a-4872-bbeb-01561a5304f7")
@@ -29627,7 +30966,7 @@
 			(at 0.974999 0 180)
 			(size 0.299999 0.449999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RFID-Inside-EN")
+			(net "RFID-Outside-EN")
 			(pinfunction "EN/UVLO_5")
 			(pintype "unspecified")
 			(uuid "8977288d-7356-464b-a8e3-b0d57ec74bfc")
@@ -29772,6 +31111,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "108a351f-d213-48df-972f-12d3229e02e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98fe7b5e-d25c-44eb-9cc6-144aa431d472")
 			(effects
 				(font
 					(size 1 1)
@@ -29960,7 +31312,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "7cce4077-c1bc-41ef-bd70-af1658faf593")
@@ -29982,7 +31334,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "701a9c3b-186d-4591-b8dd-da1e8d5507ae")
@@ -30004,7 +31356,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "9f3f03b6-5a93-4294-8f03-b66afc9fef61")
@@ -30026,7 +31378,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "Pin_8_8")
 			(pintype "passive")
 			(uuid "46a3272e-7301-440a-b889-50e7f8224c91")
@@ -30048,7 +31400,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "a04bb71a-c452-407c-96e8-6a783097a0c3")
@@ -30070,7 +31422,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/OUT_ANT2")
+			(net "/IN_ANT2")
 			(pinfunction "Pin_12_12")
 			(pintype "passive")
 			(uuid "5ad1b25e-2304-4ed7-8482-297b6eac2400")
@@ -30198,6 +31550,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "74094e94-947a-4569-afb5-325cd41643ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a456895-cabd-442f-992d-a861df3469a4")
 			(effects
 				(font
 					(size 1 1)
@@ -30417,7 +31782,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "RFID_Outside_3v3VDMOD")
+			(net "RFID_Inside_3.3VDMOD")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
 			(uuid "49eccdfd-6353-4548-9892-09a2dcfdda2c")
@@ -30428,7 +31793,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "RFID_Outside_3.3VCLK")
+			(net "RFID_Inside_3.3VCLK")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "89de72bb-8da9-473f-8baa-c1af8dfcc57b")
@@ -30461,7 +31826,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "RFID-Inside-EN")
+			(net "RFID-Outside-EN")
 			(pinfunction "Pin_9_9")
 			(pintype "passive")
 			(uuid "1da950dd-d72e-4db9-9b1e-161eb6a7d6a5")
@@ -30472,7 +31837,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "RFID_Inside_3.3VDMOD")
+			(net "RFID_Outside_3.3VDMOD")
 			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "0eb8f7d2-c619-43c2-9f50-448dd7d28741")
@@ -30483,7 +31848,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "RFID_Inside_3.3VCLK")
+			(net "RFID_Outside_3.3VCLK")
 			(pinfunction "Pin_11_11")
 			(pintype "passive")
 			(uuid "4017c4af-6adf-4e9d-98b4-f5f109649e12")
@@ -30742,6 +32107,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc3e2a52-759d-4d2c-b165-6e17110cf6b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ee9cb10e-6194-48f5-8a20-045585bd0338")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -30956,6 +32334,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c478c56-928e-4011-b626-b89163c43793")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/59cd95d2-27d7-4251-9699-c03115d1afe1")
 		(sheetname "/")
@@ -31026,7 +32417,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/IN_NODE")
+			(net "/OUT_NODE")
 			(pintype "passive")
 			(uuid "0d8f0624-bbb3-44e8-92ec-ef10643f9de8")
 		)
@@ -31175,6 +32566,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99762bd0-11f8-44ed-a384-f5a4e9ac38f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de092808-86bc-4745-9495-b11aef0ef7bd")
 			(effects
 				(font
 					(size 1 1)
@@ -31390,6 +32794,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e09a3dc9-5887-49d9-b657-568c7b78fad6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce3e9f52-88d9-430a-8264-d3fae8250150")
 			(effects
 				(font
 					(size 1 1)
@@ -31719,6 +33136,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8da78615-b71a-43ed-9e43-4eb9992a6b20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b93db063-69f2-4c6d-b388-c262120d02d3")
 			(effects
 				(font
 					(size 1 1)
@@ -32067,6 +33497,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5e3f8f0-dab9-4a8e-a3fd-eecb5a4cd1ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6489a42a-4925-4e9c-af96-aac888555e61")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -32294,6 +33737,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Number" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd953cc3-fc89-4a06-9ead-c71fa3f43ed4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/db61e359-914e-496b-b2d5-8a5247ee1919")
 		(sheetname "/")
 		(sheetfile "opencatflap.kicad_sch")
@@ -32373,7 +33829,7 @@
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/OUT_NODE")
+			(net "/IN_NODE")
 			(pinfunction "2_2")
 			(pintype "unspecified")
 			(uuid "99b839cd-7339-4bd3-9423-970415bf98b2")
@@ -32523,6 +33979,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9cbe56d3-ddeb-4389-aac9-9b3764f5b686")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a8fd82fb-231a-4c73-a82d-a6a674bcb79f")
 			(effects
 				(font
 					(size 1 1)
@@ -32800,7 +34270,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "RFIN"
+	(gr_text "RFOUT"
 		(at 138.5 129.5 0)
 		(layer "F.SilkS")
 		(uuid "e32b0025-da17-4520-abe7-b5aa8368e953")
@@ -32852,7 +34322,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "RFOUT"
+	(gr_text "RFIN"
 		(at 163.25 81.5 180)
 		(layer "F.SilkS")
 		(uuid "64428deb-9fbc-4fdd-abe6-ba037e633949")
@@ -35161,7 +36631,7 @@
 		(end 151.332 108.832)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "1d9fe24a-3214-4136-845b-8d7c975eb491")
 	)
 	(segment
@@ -35169,7 +36639,7 @@
 		(end 158.27 108.832)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "327aac48-6d37-4b5e-a3b5-4f2e7cb037de")
 	)
 	(segment
@@ -35177,7 +36647,7 @@
 		(end 158.352 108.75)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "3db5ecff-97e8-439a-a507-2fe4d19db093")
 	)
 	(segment
@@ -35185,7 +36655,7 @@
 		(end 151.25 108.914)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "8489e453-6558-4bf1-889f-e5f80f477de9")
 	)
 	(segment
@@ -35193,7 +36663,7 @@
 		(end 150.1 112.5)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "913b2040-7e9a-420b-9d4b-6aed0e344c82")
 	)
 	(segment
@@ -35201,7 +36671,7 @@
 		(end 158.352 108.832)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "9599e78f-d45c-45c7-9705-bb3c41c2c370")
 	)
 	(segment
@@ -35209,7 +36679,7 @@
 		(end 151.25 111.35)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "9a965299-ec1a-4233-948d-f37c41d6542c")
 	)
 	(segment
@@ -35217,7 +36687,7 @@
 		(end 158.352 105.407)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "9b9a58dd-79f6-43e2-a4f8-9827ab1fd0a4")
 	)
 	(segment
@@ -35225,7 +36695,7 @@
 		(end 149.98 112.38)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "aeefbebb-a629-4b49-b40d-d3bf98bbfe79")
 	)
 	(segment
@@ -35233,7 +36703,7 @@
 		(end 158.352 108.75)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "dcdfafe5-9a20-4730-b411-e07d37b696a1")
 	)
 	(segment
@@ -35241,7 +36711,7 @@
 		(end 150.1 112.5)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3.3VCLK")
+		(net "RFID_Inside_3.3VCLK")
 		(uuid "e0b40407-84b1-430f-a7a0-672bd36cec0c")
 	)
 	(segment
@@ -35249,7 +36719,7 @@
 		(end 164.5 108.75)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "0dfdf266-5b5f-4bb0-b383-f9e9f96622d4")
 	)
 	(segment
@@ -35257,7 +36727,7 @@
 		(end 164.5 107.04947)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "0fc865cc-5b2c-4c46-ab92-5e7a5cc2e6a5")
 	)
 	(segment
@@ -35265,7 +36735,7 @@
 		(end 161.817 105.817)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "28b513ae-13be-4a63-a99a-b7d8f10b35b6")
 	)
 	(segment
@@ -35273,7 +36743,7 @@
 		(end 173.83 105.32)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "4009c558-742f-4c85-a6d7-ecc9451c63a1")
 	)
 	(segment
@@ -35281,7 +36751,7 @@
 		(end 164.796 109.046)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "60dc79ef-5513-45ea-aa88-0bbeb813f195")
 	)
 	(segment
@@ -35289,7 +36759,7 @@
 		(end 173.83 106.05)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "6252c9aa-2f4c-4ffe-95a8-65834bc489cf")
 	)
 	(segment
@@ -35297,7 +36767,7 @@
 		(end 173.83 106.05)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "93683907-f9d5-4c3f-8268-673511cf61e0")
 	)
 	(segment
@@ -35305,7 +36775,7 @@
 		(end 173.83 107.67)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "d70bef5b-6e5a-41f2-93b2-ab4c5c1677fa")
 	)
 	(segment
@@ -35313,7 +36783,7 @@
 		(end 163.26753 105.817)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "dccaface-9b2a-4ae4-a723-25fcf17625b2")
 	)
 	(segment
@@ -35321,7 +36791,7 @@
 		(end 172.454 109.046)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VCLK")
+		(net "RFID_Inside_5VCLK")
 		(uuid "fe72779b-7347-473c-b620-05b05b917573")
 	)
 	(segment
@@ -35337,7 +36807,7 @@
 		(end 165.025001 115.983)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "RFID-Outside-EN")
+		(net "RFID-Inside-EN")
 		(uuid "2713986a-588c-4114-947f-c1ec48625122")
 	)
 	(segment
@@ -35345,7 +36815,7 @@
 		(end 159.75 113.63453)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-EN")
+		(net "RFID-Inside-EN")
 		(uuid "782de8fe-1fad-4cee-ba5b-7fd9ab446e4f")
 	)
 	(segment
@@ -35353,7 +36823,7 @@
 		(end 162.11547 116)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-EN")
+		(net "RFID-Inside-EN")
 		(uuid "9ab4e3d1-a410-4b08-a2f0-0271b60727a9")
 	)
 	(segment
@@ -35361,7 +36831,7 @@
 		(end 159.75 112.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-EN")
+		(net "RFID-Inside-EN")
 		(uuid "b77fb230-66e8-4e66-86d7-fc6ee51e1e29")
 	)
 	(segment
@@ -35369,7 +36839,7 @@
 		(end 159.75 119.59)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-EN")
+		(net "RFID-Inside-EN")
 		(uuid "bc279f49-6036-4162-ba3f-e61d12c35a81")
 	)
 	(segment
@@ -35377,7 +36847,7 @@
 		(end 162.5 122.42)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "RFID-Outside-EN")
+		(net "RFID-Inside-EN")
 		(uuid "bf269adf-a905-4207-b84c-b162147e4bed")
 	)
 	(segment
@@ -35385,7 +36855,7 @@
 		(end 162.5 122.34)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-EN")
+		(net "RFID-Inside-EN")
 		(uuid "f8eff7e1-ba04-43a1-bb87-b84ddbf0769b")
 	)
 	(segment
@@ -36137,7 +37607,7 @@
 		(end 136.6473 129.025)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "1584f992-af23-47b3-8417-ffef39c8a857")
 	)
 	(segment
@@ -36145,7 +37615,7 @@
 		(end 122.5 129)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "34b014a5-f505-4e85-9240-b260bfdadd02")
 	)
 	(segment
@@ -36153,7 +37623,7 @@
 		(end 122.5 129.55)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "536487b7-2b83-40c9-b592-ec6630b13dc1")
 	)
 	(segment
@@ -36161,7 +37631,7 @@
 		(end 137.575 126.45)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "92587187-0b95-463c-ab0c-3d7c8f78c06a")
 	)
 	(segment
@@ -36169,7 +37639,7 @@
 		(end 135 129.025)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "a51e10cf-edd1-490d-a3e7-7da17cba7c8d")
 	)
 	(segment
@@ -36177,7 +37647,7 @@
 		(end 135 129.025)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "cf253943-c473-4518-b053-a433112c4be9")
 	)
 	(segment
@@ -36185,7 +37655,7 @@
 		(end 137.575 120.575)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "da1e140a-0da1-4734-b1fd-5051db69dd35")
 	)
 	(segment
@@ -36193,7 +37663,7 @@
 		(end 117.5 134.55)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "e4c4bcd2-db90-402b-9c67-3a9a4aacb8d8")
 	)
 	(segment
@@ -36201,7 +37671,7 @@
 		(end 140.1049 132.4826)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "f3437cff-ad49-4982-9c52-6854b607e455")
 	)
 	(segment
@@ -36209,7 +37679,7 @@
 		(end 134.975 129)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_NODE")
+		(net "/OUT_NODE")
 		(uuid "f6868cc6-c619-45b6-bdc9-3a2943c4c237")
 	)
 	(segment
@@ -36313,7 +37783,7 @@
 		(end 121.25 120.646002)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "13efc5de-9afb-4d4c-91ea-4934d4ed7353")
 	)
 	(segment
@@ -36321,7 +37791,7 @@
 		(end 123.5 118.75)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "1696f35f-24a3-4da6-ada5-197dbefc62f0")
 	)
 	(segment
@@ -36329,7 +37799,7 @@
 		(end 123.146002 118.75)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "25ba16eb-ca07-4c25-95b0-9c15c0f7350e")
 	)
 	(segment
@@ -36337,7 +37807,7 @@
 		(end 123.25 118.5)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "4dfc6e43-e797-4eb8-ad84-ffc274bed82f")
 	)
 	(segment
@@ -36345,7 +37815,7 @@
 		(end 123.5 118.75)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "8899ed06-8147-4838-8c8d-514fcf0f5d6f")
 	)
 	(segment
@@ -36353,7 +37823,7 @@
 		(end 141.701644 114.201644)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "a4804036-1171-4985-8b08-a0ea900e77ce")
 	)
 	(segment
@@ -36361,7 +37831,7 @@
 		(end 147.5 120)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "bb271521-d9af-4e15-b8ea-439543fee38d")
 	)
 	(via
@@ -36369,7 +37839,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "99f44350-28ca-43b8-924b-0f40b65e49dd")
 	)
 	(via
@@ -36377,7 +37847,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "9ee19431-0083-4e00-bafa-7485524d009c")
 	)
 	(segment
@@ -36385,7 +37855,7 @@
 		(end 130.867144 123.382856)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "8ad3818d-6b0a-4a10-9c46-e2e48f911da1")
 	)
 	(segment
@@ -36393,7 +37863,7 @@
 		(end 140.048356 114.201644)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "f2ca89d2-bb26-48a0-a286-086550d44d83")
 	)
 	(segment
@@ -36401,7 +37871,7 @@
 		(end 128.132856 123.382856)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "RFID-Inside-EN")
+		(net "RFID-Outside-EN")
 		(uuid "f8001750-459c-4fe1-8028-6a71d064dcc6")
 	)
 	(segment
@@ -36409,7 +37879,7 @@
 		(end 138.75 94)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "03176478-2793-4f36-b1fe-be61c490989b")
 	)
 	(segment
@@ -36417,7 +37887,7 @@
 		(end 158.7807 89.403)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "3df06d5c-7519-495a-a79c-8f82263fee0a")
 	)
 	(segment
@@ -36425,7 +37895,7 @@
 		(end 138.8 93.95)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "3fbfa718-02eb-4d98-8748-b6435c89ba23")
 	)
 	(segment
@@ -36433,7 +37903,7 @@
 		(end 164.8777 95.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "45818d26-9eda-4e44-84b5-1c899bbc6b82")
 	)
 	(segment
@@ -36441,7 +37911,7 @@
 		(end 166.275 98)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "62d6dc2b-8366-4f0c-9e5b-65a0fde02abf")
 	)
 	(segment
@@ -36449,7 +37919,7 @@
 		(end 157.047 89.403)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "65c9e2d8-f01b-4eab-a155-8cdbc56b48e8")
 	)
 	(segment
@@ -36457,7 +37927,7 @@
 		(end 166.275 95.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "6853475c-c78f-4c9f-8d67-07bfcecc4471")
 	)
 	(segment
@@ -36465,7 +37935,7 @@
 		(end 152.5 93.95)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "aa39d4c5-fe4c-46b6-967c-62be7d302e26")
 	)
 	(segment
@@ -36473,7 +37943,7 @@
 		(end 166.275 100.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_NODE")
+		(net "/IN_NODE")
 		(uuid "bd43c3a0-f9b7-4816-b4d1-3e110751ceb1")
 	)
 	(segment
@@ -36497,7 +37967,7 @@
 		(end 172.56 115.19)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-SHDN")
+		(net "RFID-Inside-SHDN")
 		(uuid "0f925559-d06d-4680-83af-3e811cc7358f")
 	)
 	(segment
@@ -36505,7 +37975,7 @@
 		(end 172.227 115.523)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-SHDN")
+		(net "RFID-Inside-SHDN")
 		(uuid "0fb769c7-a32d-481d-928d-92417387d331")
 	)
 	(segment
@@ -36513,7 +37983,7 @@
 		(end 166.974999 116)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-SHDN")
+		(net "RFID-Inside-SHDN")
 		(uuid "1964d572-fd08-4000-a991-8f98449d53e6")
 	)
 	(segment
@@ -36521,7 +37991,7 @@
 		(end 170.328168 116)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-SHDN")
+		(net "RFID-Inside-SHDN")
 		(uuid "303f9d95-6d69-4f81-8157-60c1d4b173a0")
 	)
 	(segment
@@ -36529,7 +37999,7 @@
 		(end 170.805168 115.523)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-SHDN")
+		(net "RFID-Inside-SHDN")
 		(uuid "431db0c8-1eff-426d-bc8f-d4878c8bd595")
 	)
 	(segment
@@ -36537,7 +38007,7 @@
 		(end 172.56 111.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Outside-SHDN")
+		(net "RFID-Inside-SHDN")
 		(uuid "71e3bdf6-e8c5-4d31-8c96-660b64544fc5")
 	)
 	(segment
@@ -36577,7 +38047,7 @@
 		(end 168.75 104)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "08429f25-8ecb-4d07-bab6-9ddabc24a91c")
 	)
 	(segment
@@ -36585,7 +38055,7 @@
 		(end 158.333541 85.46)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "164d7db1-2334-4ac4-a62b-a02f82b54654")
 	)
 	(segment
@@ -36593,7 +38063,7 @@
 		(end 168.373541 95.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "1dd7dd70-4a3e-4041-b451-bb3b05fa27d6")
 	)
 	(segment
@@ -36601,7 +38071,7 @@
 		(end 170.75 99.525)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "4ed715ce-7fcb-4063-9936-64a301057a66")
 	)
 	(segment
@@ -36609,7 +38079,7 @@
 		(end 170.75 102)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "6aede2aa-6dc8-4128-ae2e-d092faf2bcd3")
 	)
 	(segment
@@ -36617,7 +38087,7 @@
 		(end 169.225 95.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "776b2705-786c-470b-b539-c28ec4be1e58")
 	)
 	(segment
@@ -36625,7 +38095,7 @@
 		(end 139.25 85.46)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "a59cf948-6793-4dd8-8c5f-42743850ee14")
 	)
 	(segment
@@ -36633,7 +38103,7 @@
 		(end 169.225 98)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "b5fc584b-3334-4415-8191-0dd98fa9d902")
 	)
 	(segment
@@ -36641,7 +38111,7 @@
 		(end 168.75 106.05)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/OUT_ANT2")
+		(net "/IN_ANT2")
 		(uuid "fb1bf7ca-38c2-4058-8d1c-55862bd3348d")
 	)
 	(segment
@@ -36993,7 +38463,7 @@
 		(end 125.5 114.65)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VCLK")
+		(net "RFID_Outside_3.3VCLK")
 		(uuid "2e349416-b696-44ea-9482-21af6a6daccf")
 	)
 	(segment
@@ -37001,7 +38471,7 @@
 		(end 128.548 113.373)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VCLK")
+		(net "RFID_Outside_3.3VCLK")
 		(uuid "54954104-def8-4492-a883-0adf0cec4002")
 	)
 	(segment
@@ -37009,7 +38479,7 @@
 		(end 146.323 122.073)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VCLK")
+		(net "RFID_Outside_3.3VCLK")
 		(uuid "5bdbe060-27ab-4675-bbb0-1f718a86ada4")
 	)
 	(segment
@@ -37017,7 +38487,7 @@
 		(end 146.323 123.903)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VCLK")
+		(net "RFID_Outside_3.3VCLK")
 		(uuid "64348428-5aea-467f-9760-a1d103cc768d")
 	)
 	(segment
@@ -37025,7 +38495,7 @@
 		(end 147.5 125.08)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VCLK")
+		(net "RFID_Outside_3.3VCLK")
 		(uuid "6cdd0131-12a3-4dab-80c6-fb543441b1e8")
 	)
 	(segment
@@ -37033,7 +38503,7 @@
 		(end 127.4 114.521)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VCLK")
+		(net "RFID_Outside_3.3VCLK")
 		(uuid "75271120-9b93-4240-af5f-ea5a24146bd1")
 	)
 	(segment
@@ -37041,7 +38511,7 @@
 		(end 125.805 114.955)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VCLK")
+		(net "RFID_Outside_3.3VCLK")
 		(uuid "cfd4b122-c2ab-415f-a376-e6556c22b946")
 	)
 	(segment
@@ -37049,7 +38519,7 @@
 		(end 137.623 113.373)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VCLK")
+		(net "RFID_Outside_3.3VCLK")
 		(uuid "f7fd3fe8-607c-4a51-8126-7df70ccfa0f7")
 	)
 	(segment
@@ -37185,7 +38655,7 @@
 		(end 160.90547 107.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "086de049-0869-45d4-88f3-bdb92f408bbe")
 	)
 	(segment
@@ -37193,7 +38663,7 @@
 		(end 171.29 110.45)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "0e57b21c-e94a-4288-aca3-af8be7e79d6d")
 	)
 	(segment
@@ -37201,7 +38671,7 @@
 		(end 171.29 114.14)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "1dffff90-2a68-4903-9f3b-c5b7d49a0d8d")
 	)
 	(segment
@@ -37209,7 +38679,7 @@
 		(end 162.19847 108.543)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "2ba7d23a-ffc9-4647-a4d8-52d9ecb63738")
 	)
 	(segment
@@ -37217,7 +38687,7 @@
 		(end 171.29 110.29)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "2bc862ea-81d3-48f2-bbaa-9a0562c71851")
 	)
 	(segment
@@ -37225,7 +38695,7 @@
 		(end 171.75 114.6)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "48bad599-aa0a-4977-a17f-a0112b1c03ce")
 	)
 	(segment
@@ -37233,7 +38703,7 @@
 		(end 170.34 109.5)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "6460ca0c-f911-430f-9bfc-c132a301500a")
 	)
 	(segment
@@ -37241,7 +38711,7 @@
 		(end 162.98753 108.543)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "96d9ff05-47c5-4acd-b52e-e1bc19e1b0fa")
 	)
 	(segment
@@ -37249,7 +38719,7 @@
 		(end 171.29 111.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "b74cc062-07f7-4b36-9fbe-84afda34e001")
 	)
 	(segment
@@ -37257,7 +38727,7 @@
 		(end 163.94453 109.5)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "c2faa6ab-2759-4d77-9104-5aeb06c4df17")
 	)
 	(segment
@@ -37265,7 +38735,7 @@
 		(end 171.29 111.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_5VDMOD")
+		(net "RFID_Inside_5VDMOD")
 		(uuid "ed8c14cb-40a5-4b27-a335-be76ece31aa6")
 	)
 	(segment
@@ -37609,7 +39079,7 @@
 		(end 129.5 109.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VDMOD")
+		(net "RFID_Outside_3.3VDMOD")
 		(uuid "554c1177-271c-4606-adc0-3764c2da8241")
 	)
 	(segment
@@ -37617,7 +39087,7 @@
 		(end 147.5 122.54)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VDMOD")
+		(net "RFID_Outside_3.3VDMOD")
 		(uuid "5eaddd38-8a98-4d4a-b12f-d084537d35fb")
 	)
 	(segment
@@ -37625,7 +39095,7 @@
 		(end 125.6 109.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VDMOD")
+		(net "RFID_Outside_3.3VDMOD")
 		(uuid "9bfd036d-2169-4dc3-99ef-f5b17d1d5db7")
 	)
 	(segment
@@ -37633,7 +39103,7 @@
 		(end 134.21 109.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_3.3VDMOD")
+		(net "RFID_Outside_3.3VDMOD")
 		(uuid "ebf09526-a624-4e64-b4bd-9f1c1ae47ac2")
 	)
 	(segment
@@ -37657,7 +39127,7 @@
 		(end 132.62 137.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "2e8ac823-9016-4e10-ba2d-2507e0eb95c9")
 	)
 	(segment
@@ -37665,7 +39135,7 @@
 		(end 138.761034 118.971)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "4837d3fa-efab-4e47-97e6-c8e342c219d7")
 	)
 	(segment
@@ -37673,7 +39143,7 @@
 		(end 122.46 137.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "4c760d6c-c6e4-4fbf-a0b5-f33da667e75a")
 	)
 	(segment
@@ -37681,7 +39151,7 @@
 		(end 135.219 118.971)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "4f7266b8-22cb-42c8-a06b-093ab318fa80")
 	)
 	(segment
@@ -37689,7 +39159,7 @@
 		(end 135.16 137.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "5c784dbf-3282-4fab-9d32-41bb8f897244")
 	)
 	(segment
@@ -37697,7 +39167,7 @@
 		(end 114.5 137.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "6298dd6a-4593-46c4-8b8f-9c1dc2e20d48")
 	)
 	(segment
@@ -37705,7 +39175,7 @@
 		(end 134.595 119.595)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "88078377-3552-45d5-8855-aa85318b3f22")
 	)
 	(segment
@@ -37713,7 +39183,7 @@
 		(end 143.219301 132.9442)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "bb0e7110-cdc8-425a-9187-847d7cf6da9b")
 	)
 	(segment
@@ -37721,7 +39191,7 @@
 		(end 143.219301 123.429267)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "c85d5007-92be-4b76-b3a1-bef29fa3571a")
 	)
 	(segment
@@ -37729,7 +39199,7 @@
 		(end 138.663501 137.5)
 		(width 0.508)
 		(layer "F.Cu")
-		(net "/IN_ANT2")
+		(net "/OUT_ANT2")
 		(uuid "ec59b835-51a5-4e04-82c7-3fa133a043a9")
 	)
 	(segment
@@ -37833,7 +39303,7 @@
 		(end 130.5 122.859)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VCLK")
+		(net "RFID_Outside_5VCLK")
 		(uuid "13981eea-8680-494e-8ec2-2d51b4325f38")
 	)
 	(segment
@@ -37841,7 +39311,7 @@
 		(end 133.1 124.675)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VCLK")
+		(net "RFID_Outside_5VCLK")
 		(uuid "169cd16c-9177-45a5-844d-247d36221c33")
 	)
 	(segment
@@ -37849,7 +39319,7 @@
 		(end 133.1 124.675)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VCLK")
+		(net "RFID_Outside_5VCLK")
 		(uuid "75c25a40-1bb6-4741-a83b-646575e29b83")
 	)
 	(segment
@@ -37857,7 +39327,7 @@
 		(end 123.927 127.827)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VCLK")
+		(net "RFID_Outside_5VCLK")
 		(uuid "7d5c91aa-2818-40fd-8c2b-d4c24bb881a4")
 	)
 	(segment
@@ -37865,7 +39335,7 @@
 		(end 132.316 124.675)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VCLK")
+		(net "RFID_Outside_5VCLK")
 		(uuid "ad63c0f6-83cf-4176-835a-19cd80425893")
 	)
 	(segment
@@ -37873,7 +39343,7 @@
 		(end 132.3 124.675)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VCLK")
+		(net "RFID_Outside_5VCLK")
 		(uuid "ca47ce7f-880a-42fd-9bdb-4caa1e693c0a")
 	)
 	(segment
@@ -37881,7 +39351,7 @@
 		(end 129.148 127.827)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VCLK")
+		(net "RFID_Outside_5VCLK")
 		(uuid "db9e4e6f-81c2-4b62-83b9-c1412ced573d")
 	)
 	(segment
@@ -37889,7 +39359,7 @@
 		(end 130.5 115)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VCLK")
+		(net "RFID_Outside_5VCLK")
 		(uuid "f400d787-f6cc-454c-b4c5-6cd50d9835ea")
 	)
 	(segment
@@ -37897,7 +39367,7 @@
 		(end 128.520856 122.755856)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "23c7ea39-28ce-4d40-9f13-54209ee081ad")
 	)
 	(segment
@@ -37905,7 +39375,7 @@
 		(end 127.4 110.85)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "3440aab6-9d61-4960-8433-a8feacabffe5")
 	)
 	(segment
@@ -37913,7 +39383,7 @@
 		(end 131.5 110.25)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "8884f06e-8eb9-4170-bb3f-9580d447316c")
 	)
 	(segment
@@ -37921,7 +39391,7 @@
 		(end 131.455 110.205)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "b8c006bd-e6a2-4150-b969-ccbc22bdac8b")
 	)
 	(segment
@@ -37929,7 +39399,7 @@
 		(end 127.25 111)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "c46e847f-b3d6-4ef8-b2d6-f6a429b8096d")
 	)
 	(segment
@@ -37937,7 +39407,7 @@
 		(end 127.9 122.135)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "f09fbefb-c4c5-4185-80b3-ff458c184429")
 	)
 	(via
@@ -37945,7 +39415,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "b147a408-0143-4691-9ff5-d5a1444412b1")
 	)
 	(via
@@ -37953,7 +39423,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "fa42f594-de90-40c7-a5d1-5bb1bf9804af")
 	)
 	(segment
@@ -37961,7 +39431,7 @@
 		(end 127.25 120.511712)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "6247e516-1a1e-45a7-a401-597563c23e57")
 	)
 	(segment
@@ -37969,7 +39439,7 @@
 		(end 129.494144 122.755856)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "RFID_Inside_5VDMOD")
+		(net "RFID_Outside_5VDMOD")
 		(uuid "797b40c1-8900-4af6-bc59-4b309b6b5207")
 	)
 	(segment
@@ -38081,7 +39551,7 @@
 		(end 121.276998 123.526998)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-SHDN")
+		(net "RFID-Outside-SHDN")
 		(uuid "091678b9-3afd-45a9-802b-b5ddf5a32f38")
 	)
 	(segment
@@ -38089,7 +39559,7 @@
 		(end 122.962303 122.941693)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-SHDN")
+		(net "RFID-Outside-SHDN")
 		(uuid "149de15b-98af-4526-b37c-2ad25af5e6ff")
 	)
 	(segment
@@ -38097,7 +39567,7 @@
 		(end 127.436693 122.941693)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-SHDN")
+		(net "RFID-Outside-SHDN")
 		(uuid "55aa359a-8626-43de-937e-07e33ad80bab")
 	)
 	(segment
@@ -38105,7 +39575,7 @@
 		(end 121.25 122.974999)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-SHDN")
+		(net "RFID-Outside-SHDN")
 		(uuid "bbad3e62-9c21-4492-a16e-8e0be5d6dc61")
 	)
 	(segment
@@ -38113,7 +39583,7 @@
 		(end 121.25 122.974999)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-SHDN")
+		(net "RFID-Outside-SHDN")
 		(uuid "cf745ece-e349-40ea-8091-ecc8f8fab245")
 	)
 	(segment
@@ -38121,7 +39591,7 @@
 		(end 122.376998 123.526998)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-SHDN")
+		(net "RFID-Outside-SHDN")
 		(uuid "d27c986a-ab05-4cba-af74-72af0461a679")
 	)
 	(segment
@@ -38129,7 +39599,7 @@
 		(end 121.25 123.5)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID-Inside-SHDN")
+		(net "RFID-Outside-SHDN")
 		(uuid "e2410da1-42d0-4348-ada8-fad6221155b9")
 	)
 	(segment
@@ -38241,7 +39711,7 @@
 		(end 150.35 109.75)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3v3VDMOD")
+		(net "RFID_Inside_3.3VDMOD")
 		(uuid "0fa240d8-053c-42ac-9667-884a39338409")
 	)
 	(segment
@@ -38249,7 +39719,7 @@
 		(end 150.35 109.75)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3v3VDMOD")
+		(net "RFID_Inside_3.3VDMOD")
 		(uuid "2d27688f-dd69-40e2-b623-c279eb4403db")
 	)
 	(segment
@@ -38257,7 +39727,7 @@
 		(end 150.795 108.205)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3v3VDMOD")
+		(net "RFID_Inside_3.3VDMOD")
 		(uuid "2d3606e8-4eed-4df3-834e-f681e2a0f3ae")
 	)
 	(segment
@@ -38265,7 +39735,7 @@
 		(end 150.35 108.65)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3v3VDMOD")
+		(net "RFID_Inside_3.3VDMOD")
 		(uuid "4a5951bc-e5b4-4be2-a243-43b8cb805b52")
 	)
 	(segment
@@ -38273,7 +39743,7 @@
 		(end 150.26 109.84)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "RFID_Outside_3v3VDMOD")
+		(net "RFID_Inside_3.3VDMOD")
 		(uuid "e32fd028-2905-440f-a8f3-07815c797cd1")
 	)
 	(segment
